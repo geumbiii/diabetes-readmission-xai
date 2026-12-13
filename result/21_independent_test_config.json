@@ -1,0 +1,48 @@
+{
+  "experiment": "21_independent_test_evaluation",
+  "methods": [
+    "Baseline",
+    "Class Weight",
+    "SMOTE"
+  ],
+  "models": [
+    "Logistic Regression",
+    "Random Forest",
+    "ANN",
+    "XGBoost",
+    "Hybrid CNN-LSTM"
+  ],
+  "n_folds": 10,
+  "prediction_method": "Mean predicted probability across 10 fold models.",
+  "thresholds": {
+    "Baseline": {
+      "Logistic Regression": 0.1180053108276226,
+      "Random Forest": 0.1466666666666666,
+      "ANN": 0.1524573,
+      "XGBoost": 0.13608997,
+      "Hybrid CNN-LSTM": 0.10638338
+    },
+    "Class Weight": {
+      "Logistic Regression": 0.5235084427512251,
+      "Random Forest": 0.1325804521960201,
+      "ANN": 0.5860467,
+      "XGBoost": 0.5334009,
+      "Hybrid CNN-LSTM": 0.49770212
+    },
+    "SMOTE": {
+      "Logistic Regression": 0.5263657341904605,
+      "Random Forest": 0.1733333333333333,
+      "ANN": 0.3870414,
+      "XGBoost": 0.19371733,
+      "Hybrid CNN-LSTM": 0.27131715
+    }
+  },
+  "default_threshold": 0.5,
+  "threshold_selection_data": "Development OOF predictions only",
+  "independent_test_used_for_threshold_selection": false,
+  "independent_test_used_for_model_training": false,
+  "test_records": 20031,
+  "test_positive_records": 2319,
+  "test_positive_prevalence": 0.11577055563875992,
+  "device": "cpu"
+}

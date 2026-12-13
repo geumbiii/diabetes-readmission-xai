@@ -1,0 +1,48 @@
+{
+    "experiment": 20,
+    "description": "Integrated comparison of Baseline, Class Weight, and SMOTE using default and cross-fitted optimized thresholds.",
+    "methods": [
+        "Baseline",
+        "Class Weight",
+        "SMOTE"
+    ],
+    "models": [
+        "ANN",
+        "Hybrid CNN-LSTM",
+        "Logistic Regression",
+        "Random Forest",
+        "XGBoost"
+    ],
+    "threshold_types": [
+        "Cross-fitted optimized",
+        "Default (0.5)"
+    ],
+    "expected_rows": 30,
+    "independent_test_used": false,
+    "input_files": {
+        "Baseline": {
+            "default_file": "12_model_performance_comparison.csv",
+            "optimized_file": "14_threshold_overall_metrics.csv",
+            "optimized_filter_column": "Evaluation",
+            "optimized_filter_value": "Cross-fitted optimized threshold"
+        },
+        "Class Weight": {
+            "default_file": "16_class_weighted_metrics_summary.csv",
+            "optimized_file": "17_class_weighted_threshold_overall_metrics.csv",
+            "optimized_filter_column": "Threshold_Type",
+            "optimized_filter_value": "Cross-Fitted Optimized"
+        },
+        "SMOTE": {
+            "default_file": "18_smote_metrics_summary.csv",
+            "optimized_file": "19_smote_threshold_overall_metrics.csv",
+            "optimized_filter_column": null,
+            "optimized_filter_value": null
+        }
+    },
+    "output_files": [
+        "20_imbalance_complete_comparison.csv",
+        "20_imbalance_best_methods.csv",
+        "20_threshold_optimization_changes.csv",
+        "20_imbalance_comparison_config.json"
+    ]
+}

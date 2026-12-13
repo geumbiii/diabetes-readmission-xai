@@ -1,0 +1,8 @@
+{
+  "development_unique_patients": 56036,
+  "independent_test_unique_patients": 13951,
+  "overlapping_patients": 0,
+  "patient_overlap_detected": false,
+  "independent_test_used_for_training": false,
+  "independent_test_used_for_threshold_tuning": false
+}

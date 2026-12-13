@@ -1,0 +1,31 @@
+Method,Model,Threshold_Type,Threshold,TN,FP,FN,TP
+Baseline,ANN,Default (0.5),0.5,17712,0,2319,0
+Baseline,ANN,Development-selected,0.1524573,13599,4113,1358,961
+Baseline,Hybrid CNN-LSTM,Default (0.5),0.5,17671,41,2293,26
+Baseline,Hybrid CNN-LSTM,Development-selected,0.10638338,10642,7070,970,1349
+Baseline,Logistic Regression,Default (0.5),0.5,17656,56,2272,47
+Baseline,Logistic Regression,Development-selected,0.1180053108276226,11156,6556,1028,1291
+Baseline,Random Forest,Default (0.5),0.5,17680,32,2299,20
+Baseline,Random Forest,Development-selected,0.1466666666666666,7676,10036,599,1720
+Baseline,XGBoost,Default (0.5),0.5,17680,32,2291,28
+Baseline,XGBoost,Development-selected,0.13608997,14095,3617,1343,976
+Class Weight,ANN,Default (0.5),0.5,12089,5623,1168,1151
+Class Weight,ANN,Development-selected,0.5860467,15282,2430,1643,676
+Class Weight,Hybrid CNN-LSTM,Default (0.5),0.5,12551,5161,1227,1092
+Class Weight,Hybrid CNN-LSTM,Development-selected,0.49770212,12492,5220,1221,1098
+Class Weight,Logistic Regression,Default (0.5),0.5,11014,6698,996,1323
+Class Weight,Logistic Regression,Development-selected,0.5235084427512251,12299,5413,1188,1131
+Class Weight,Random Forest,Default (0.5),0.5,17711,1,2319,0
+Class Weight,Random Forest,Development-selected,0.1325804521960201,11949,5763,1123,1196
+Class Weight,XGBoost,Default (0.5),0.5,12134,5578,1118,1201
+Class Weight,XGBoost,Development-selected,0.5334009,13755,3957,1342,977
+SMOTE,ANN,Default (0.5),0.5,17681,31,2302,17
+SMOTE,ANN,Development-selected,0.3870414,17606,106,2266,53
+SMOTE,Hybrid CNN-LSTM,Default (0.5),0.5,17491,221,2261,58
+SMOTE,Hybrid CNN-LSTM,Development-selected,0.27131715,14635,3077,1706,613
+SMOTE,Logistic Regression,Default (0.5),0.5,13480,4232,1390,929
+SMOTE,Logistic Regression,Development-selected,0.5263657341904605,14447,3265,1522,797
+SMOTE,Random Forest,Default (0.5),0.5,17684,28,2308,11
+SMOTE,Random Forest,Development-selected,0.1733333333333333,9865,7847,867,1452
+SMOTE,XGBoost,Default (0.5),0.5,17693,19,2299,20
+SMOTE,XGBoost,Development-selected,0.19371733,14925,2787,1535,784
