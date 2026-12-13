@@ -1,0 +1,13 @@
+,Record_Count
+missing_diag_1,20
+missing_diag_2,356
+missing_diag_3,1419
+negative_time_in_hospital,0
+negative_num_lab_procedures,0
+negative_num_procedures,0
+negative_num_medications,0
+negative_number_outpatient,0
+negative_number_emergency,0
+negative_number_inpatient,0
+negative_number_diagnoses,0
+any_quality_flag,1518
