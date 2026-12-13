@@ -1,0 +1,12 @@
+Metric,Value
+Number of folds,10
+Total development records,79309
+Unique development patients,56036
+Total training-validation checks,10
+Total patient overlap,0
+Total training missing after preprocessing,0
+Total validation missing after preprocessing,0
+Total training infinite values,0
+Total validation infinite values,0
+Total unseen validation categories,4
+Number of features,18

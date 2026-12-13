@@ -1,0 +1,269 @@
+{
+    "final_development_configuration": {
+        "selection_metric": "Mean 10-fold PR-AUC",
+        "ensemble_methods": [
+            "Equal Soft Voting",
+            "PR-AUC-weighted Soft Voting"
+        ],
+        "top_k": 3,
+        "selected_models": [
+            "XGBoost",
+            "ANN",
+            "Logistic Regression"
+        ],
+        "weights": {
+            "XGBoost": 0.35763306160509833,
+            "ANN": 0.3246574618478224,
+            "Logistic Regression": 0.31770947654707926
+        },
+        "default_threshold": 0.5,
+        "cross_fitted_evaluation": true,
+        "cross_fitted_selection_method": "For each held-out fold, model selection and weights were calculated using the other 9 folds only.",
+        "weight_method": "Weights proportional to mean PR-AUC across training folds. These are heuristic weights, not optimized coefficients.",
+        "independent_test_used": false,
+        "independent_test_evaluation_completed": false,
+        "note": "This configuration uses all 10 development folds. It is intended for a later independent-test evaluation."
+    },
+    "cross_fitted_fold_selections": [
+        {
+            "Heldout_Fold": 1,
+            "Training_Folds": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3575988129855119,
+                "ANN": 0.32507154398629895,
+                "Logistic Regression": 0.31732964302818917
+            }
+        },
+        {
+            "Heldout_Fold": 2,
+            "Training_Folds": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.35782847142884544,
+                "ANN": 0.3245872970441761,
+                "Logistic Regression": 0.31758423152697834
+            }
+        },
+        {
+            "Heldout_Fold": 3,
+            "Training_Folds": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3580576677742309,
+                "ANN": 0.3240048933784119,
+                "Logistic Regression": 0.3179374388473571
+            }
+        },
+        {
+            "Heldout_Fold": 4,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3582025580366015,
+                "ANN": 0.3239689126223941,
+                "Logistic Regression": 0.3178285293410044
+            }
+        },
+        {
+            "Heldout_Fold": 5,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3578628179294076,
+                "ANN": 0.3245065937922958,
+                "Logistic Regression": 0.3176305882782966
+            }
+        },
+        {
+            "Heldout_Fold": 6,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3567100359026788,
+                "ANN": 0.32553816938940683,
+                "Logistic Regression": 0.3177517947079143
+            }
+        },
+        {
+            "Heldout_Fold": 7,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3572206628705119,
+                "ANN": 0.3245094237262316,
+                "Logistic Regression": 0.31826991340325644
+            }
+        },
+        {
+            "Heldout_Fold": 8,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3586891400530428,
+                "ANN": 0.324155877899281,
+                "Logistic Regression": 0.3171549820476763
+            }
+        },
+        {
+            "Heldout_Fold": 9,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3571817498466827,
+                "ANN": 0.3251647835985305,
+                "Logistic Regression": 0.3176534665547868
+            }
+        },
+        {
+            "Heldout_Fold": 10,
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "Selected_Models": [
+                "XGBoost",
+                "ANN",
+                "Logistic Regression"
+            ],
+            "Weights": {
+                "XGBoost": 0.3569721621156741,
+                "ANN": 0.325070858936537,
+                "Logistic Regression": 0.31795697894778885
+            }
+        }
+    ]
+}
