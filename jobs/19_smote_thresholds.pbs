@@ -1,0 +1,32 @@
+
+#!/bin/bash
+#PBS -N diabetes_19_smote_thr
+#PBS -q training
+#PBS -l select=1:ncpus=2:mem=8gb
+#PBS -l walltime=01:00:00
+#PBS -j oe
+#PBS -o /mmfs1/scratch/geumbi.lee/diabetes_xai/logs/19_smote_thresholds.log
+#PBS -W group_list=x-ccast-prj-training
+
+cd /mmfs1/scratch/geumbi.lee/diabetes_xai || exit 1
+
+module purge
+source /mmfs1/apps/pyenvs/anaconda3-2022.05/etc/profile.d/conda.sh
+conda activate pytorch
+
+export PYTHONPATH="$HOME/.local/pytorch-packages"
+export PYTHONNOUSERSITE=1
+
+echo "========================================"
+echo "JOB START: $(date)"
+echo "========================================"
+
+python -u scripts/19_optimize_smote_thresholds.py
+status=$?
+
+echo "========================================"
+echo "JOB END: $(date)"
+echo "Exit status: $status"
+echo "========================================"
+
+exit $status

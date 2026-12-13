@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -N diabetes_10fold
+#PBS -q training
+#PBS -l select=1:ncpus=2:mem=8gb
+#PBS -l walltime=00:20:00
+#PBS -j oe
+#PBS -o /mmfs1/scratch/geumbi.lee/diabetes_xai/logs/09_create_cv_folds.log
+#PBS -W group_list=x-ccast-prj-training
+
+cd /mmfs1/scratch/geumbi.lee/diabetes_xai || exit 1
+
+module purge
+source /mmfs1/apps/pyenvs/anaconda3-2022.05/etc/profile.d/conda.sh
+conda activate pytorch
+
+export PYTHONPATH="$HOME/.local/pytorch-packages"
+export PYTHONNOUSERSITE=1
+
+echo "===== JOB START ====="
+date
+hostname
+
+python scripts/09_create_cv_folds.py
+
+echo "===== JOB END ====="
+date

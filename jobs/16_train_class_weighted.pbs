@@ -1,0 +1,37 @@
+
+#!/bin/bash
+#PBS -N diabetes_16_weighted
+#PBS -q training
+#PBS -l select=1:ncpus=4:mem=32gb
+#PBS -l walltime=12:00:00
+#PBS -j oe
+#PBS -o /mmfs1/scratch/geumbi.lee/diabetes_xai/logs/16_train_class_weighted.log
+#PBS -W group_list=x-ccast-prj-training
+
+cd /mmfs1/scratch/geumbi.lee/diabetes_xai || exit 1
+
+module purge
+
+source /mmfs1/apps/pyenvs/anaconda3-2022.05/etc/profile.d/conda.sh
+conda activate pytorch
+
+export PYTHONPATH="$HOME/.local/pytorch-packages"
+export PYTHONNOUSERSITE=1
+
+echo "========================================"
+echo "JOB START"
+date
+hostname
+echo "========================================"
+
+python -u scripts/16_train_class_weighted.py
+
+STATUS=$?
+
+echo "========================================"
+echo "JOB END"
+echo "Exit status: $STATUS"
+date
+echo "========================================"
+
+exit $STATUS

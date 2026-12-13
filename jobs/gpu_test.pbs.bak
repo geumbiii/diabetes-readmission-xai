@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -N diabetes_gpu_test
+#PBS -q training
+#PBS -l select=1:ncpus=4:ngpus=1:mem=16gb
+#PBS -l walltime=00:10:00
+#PBS -j oe
+#PBS -o /mmfs1/scratch/geumbi.lee/diabetes_xai/logs/gpu_test.log
+#PBS -W group_list=x-ccast-prj-training
+
+cd /mmfs1/scratch/geumbi.lee/diabetes_xai
+
+module purge
+source /mmfs1/apps/pyenvs/anaconda3-2022.05/etc/profile.d/conda.sh
+conda activate tf-2.16
+
+export PYTHONNOUSERSITE=1
+
+python scripts/gpu_test.py
