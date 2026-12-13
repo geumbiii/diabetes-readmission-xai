@@ -1,0 +1,7 @@
+{
+    "Logistic Regression": 0.5235084427512251,
+    "Random Forest": 0.1325804521960201,
+    "ANN": 0.5860467,
+    "XGBoost": 0.5334009,
+    "Hybrid CNN-LSTM": 0.49770212
+}

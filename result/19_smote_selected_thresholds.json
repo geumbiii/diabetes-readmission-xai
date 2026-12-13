@@ -1,0 +1,13 @@
+{
+    "experiment": "SMOTE",
+    "method": "Cross-fitted F1 maximization",
+    "full_development_thresholds": {
+        "Logistic Regression": 0.5263657341904605,
+        "Random Forest": 0.1733333333333333,
+        "ANN": 0.3870414,
+        "XGBoost": 0.19371733,
+        "Hybrid CNN-LSTM": 0.27131715
+    },
+    "independent_test_used": false,
+    "note": "F1-optimal thresholds are not clinically validated."
+}

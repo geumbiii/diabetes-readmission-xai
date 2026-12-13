@@ -1,0 +1,17 @@
+{
+  "experiment": "SMOTE",
+  "seed": 42,
+  "n_folds": 10,
+  "threshold": 0.5,
+  "oversampling": true,
+  "method": "SMOTE",
+  "k_neighbors": 5,
+  "sampling_strategy": "auto",
+  "validation_oversampling": false,
+  "independent_test_used": false,
+  "device": "cpu",
+  "categorical_limitation": "Standard SMOTE interpolates encoded categorical columns and may create fractional values; SMOTENC is not used.",
+  "epochs": 100,
+  "batch_size": 512,
+  "learning_rate": 0.001
+}

@@ -1,0 +1,71 @@
+Threshold_Type,Model,Metric,Best_Method,Best_Value
+Default (0.5),ANN,Accuracy,Baseline,0.8866404084161477
+Default (0.5),ANN,Precision,Baseline,0.3212121212121211
+Default (0.5),ANN,Recall,Class Weight,0.6129223478580772
+Default (0.5),ANN,F1,Class Weight,0.2650423137759591
+Default (0.5),ANN,ROC_AUC,Class Weight,0.6552974994745865
+Default (0.5),ANN,PR_AUC,Class Weight,0.2079182961213032
+Default (0.5),ANN,Brier_Score,Baseline,0.0970270614329748
+Default (0.5),Hybrid CNN-LSTM,Accuracy,Baseline,0.8848981700120341
+Default (0.5),Hybrid CNN-LSTM,Precision,Baseline,0.3621354605809708
+Default (0.5),Hybrid CNN-LSTM,Recall,Class Weight,0.5644076812651749
+Default (0.5),Hybrid CNN-LSTM,F1,Class Weight,0.24882954107888
+Default (0.5),Hybrid CNN-LSTM,ROC_AUC,Baseline,0.6400682777812381
+Default (0.5),Hybrid CNN-LSTM,PR_AUC,Baseline,0.1927329545273516
+Default (0.5),Hybrid CNN-LSTM,Brier_Score,Baseline,0.0987596801689742
+Default (0.5),Logistic Regression,Accuracy,Baseline,0.8865525037309056
+Default (0.5),Logistic Regression,Precision,Baseline,0.4757193300788251
+Default (0.5),Logistic Regression,Recall,SMOTE,0.5330254985679805
+Default (0.5),Logistic Regression,F1,Class Weight,0.2591211710439488
+Default (0.5),Logistic Regression,ROC_AUC,Class Weight,0.6473244846532088
+Default (0.5),Logistic Regression,PR_AUC,Class Weight,0.2019835797422927
+Default (0.5),Logistic Regression,Brier_Score,Baseline,0.0973952945991465
+Default (0.5),Random Forest,Accuracy,Baseline,0.8866289757920308
+Default (0.5),Random Forest,Precision,Baseline,0.5222396624553711
+Default (0.5),Random Forest,Recall,SMOTE,0.0188192629261254
+Default (0.5),Random Forest,F1,SMOTE,0.0354938083364724
+Default (0.5),Random Forest,ROC_AUC,Class Weight,0.6397267338654176
+Default (0.5),Random Forest,PR_AUC,Baseline,0.1987254786145819
+Default (0.5),Random Forest,Brier_Score,Class Weight,0.0981551035771823
+Default (0.5),XGBoost,Accuracy,Baseline,0.8867788159154321
+Default (0.5),XGBoost,Precision,Baseline,0.5349404761904761
+Default (0.5),XGBoost,Recall,Class Weight,0.5835163930141294
+Default (0.5),XGBoost,F1,Class Weight,0.2736899249701672
+Default (0.5),XGBoost,ROC_AUC,Baseline,0.6682916270370601
+Default (0.5),XGBoost,PR_AUC,Baseline,0.2268497899798568
+Default (0.5),XGBoost,Brier_Score,Baseline,0.0958502113385201
+Cross-fitted optimized,ANN,Accuracy,Class Weight,0.7307619563983911
+Cross-fitted optimized,ANN,Precision,Class Weight,0.1932889903702968
+Cross-fitted optimized,ANN,Recall,SMOTE,0.5186214563646471
+Cross-fitted optimized,ANN,F1,Class Weight,0.2672523249030575
+Cross-fitted optimized,ANN,ROC_AUC,Baseline,0.6551305425896823
+Cross-fitted optimized,ANN,PR_AUC,Class Weight,0.2055290396498472
+Cross-fitted optimized,ANN,Brier_Score,Baseline,0.0970325633887647
+Cross-fitted optimized,Hybrid CNN-LSTM,Accuracy,Class Weight,0.628201086887995
+Cross-fitted optimized,Hybrid CNN-LSTM,Precision,Baseline,0.1614416193532461
+Cross-fitted optimized,Hybrid CNN-LSTM,Recall,Baseline,0.5816564758199
+Cross-fitted optimized,Hybrid CNN-LSTM,F1,Baseline,0.2527353090355771
+Cross-fitted optimized,Hybrid CNN-LSTM,ROC_AUC,Baseline,0.6387474644627136
+Cross-fitted optimized,Hybrid CNN-LSTM,PR_AUC,Baseline,0.1902330618431179
+Cross-fitted optimized,Hybrid CNN-LSTM,Brier_Score,Baseline,0.0987615397109853
+Cross-fitted optimized,Logistic Regression,Accuracy,Class Weight,0.7161860570679242
+Cross-fitted optimized,Logistic Regression,Precision,Class Weight,0.1857501627755557
+Cross-fitted optimized,Logistic Regression,Recall,Baseline,0.4688160088938299
+Cross-fitted optimized,Logistic Regression,F1,Class Weight,0.2619274026953471
+Cross-fitted optimized,Logistic Regression,ROC_AUC,Class Weight,0.6472684073568002
+Cross-fitted optimized,Logistic Regression,PR_AUC,Class Weight,0.2007144077379488
+Cross-fitted optimized,Logistic Regression,Brier_Score,Baseline,0.0974012478918245
+Cross-fitted optimized,Random Forest,Accuracy,Class Weight,0.6767832150197329
+Cross-fitted optimized,Random Forest,Precision,Class Weight,0.1730398899587345
+Cross-fitted optimized,Random Forest,Recall,Baseline,0.4964980544747082
+Cross-fitted optimized,Random Forest,F1,Baseline,0.2563425553897371
+Cross-fitted optimized,Random Forest,ROC_AUC,Class Weight,0.639576673479116
+Cross-fitted optimized,Random Forest,PR_AUC,Baseline,0.1967816988879516
+Cross-fitted optimized,Random Forest,Brier_Score,Class Weight,0.0981599834078237
+Cross-fitted optimized,XGBoost,Accuracy,Baseline,0.7413660492504003
+Cross-fitted optimized,XGBoost,Precision,Baseline,0.2050704225352112
+Cross-fitted optimized,XGBoost,Recall,SMOTE,0.5127292940522512
+Cross-fitted optimized,XGBoost,F1,Baseline,0.2807854137447405
+Cross-fitted optimized,XGBoost,ROC_AUC,Baseline,0.6679004540942469
+Cross-fitted optimized,XGBoost,PR_AUC,Baseline,0.2251884175872696
+Cross-fitted optimized,XGBoost,Brier_Score,Baseline,0.095856998230532
