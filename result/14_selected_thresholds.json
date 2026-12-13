@@ -1,0 +1,918 @@
+{
+    "threshold_selection_metric": "F1",
+    "threshold_selection_method": "Maximum F1 using precision_recall_curve.",
+    "cross_fitted_method": "For each held-out fold, thresholds were selected using the other 9 folds and evaluated on the held-out fold.",
+    "default_threshold": 0.5,
+    "final_development_thresholds": {
+        "Logistic Regression": 0.1180053108276226,
+        "Random Forest": 0.1466666666666666,
+        "ANN": 0.1524573,
+        "XGBoost": 0.13608997,
+        "Hybrid CNN-LSTM": 0.10638338
+    },
+    "final_threshold_note": "Final thresholds were selected using all development OOF predictions. They are intended for subsequent independent test evaluation and must not be reported as unbiased development performance estimates.",
+    "independent_test_used": false,
+    "independent_test_evaluation_completed": false,
+    "fold_threshold_details": [
+        {
+            "Heldout_Fold": 1,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1179923689833728,
+            "Training_Best_F1": 0.2606188608397271,
+            "Heldout_F1": 0.26372278442195646
+        },
+        {
+            "Heldout_Fold": 1,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25543305079306616,
+            "Heldout_F1": 0.2645869439630271
+        },
+        {
+            "Heldout_Fold": 1,
+            "Model": "ANN",
+            "Training_Folds": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1524573,
+            "Training_Best_F1": 0.26931585757771387,
+            "Heldout_F1": 0.27397260273972607
+        },
+        {
+            "Heldout_Fold": 1,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13608997,
+            "Training_Best_F1": 0.2820009997304134,
+            "Heldout_F1": 0.2864285714285714
+        },
+        {
+            "Heldout_Fold": 1,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.11877818,
+            "Training_Best_F1": 0.2547122651215244,
+            "Heldout_F1": 0.25429184549356226
+        },
+        {
+            "Heldout_Fold": 2,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1180053108276226,
+            "Training_Best_F1": 0.26164705882313366,
+            "Heldout_F1": 0.25450180072028816
+        },
+        {
+            "Heldout_Fold": 2,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25719120135325496,
+            "Heldout_F1": 0.24879295654643568
+        },
+        {
+            "Heldout_Fold": 2,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1524573,
+            "Training_Best_F1": 0.27110355973599304,
+            "Heldout_F1": 0.25722200237435694
+        },
+        {
+            "Heldout_Fold": 2,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13608997,
+            "Training_Best_F1": 0.2841204044469413,
+            "Heldout_F1": 0.2678690714762859
+        },
+        {
+            "Heldout_Fold": 2,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.10638338,
+            "Training_Best_F1": 0.2560063016932458,
+            "Heldout_F1": 0.2463014794082367
+        },
+        {
+            "Heldout_Fold": 3,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1216609271243398,
+            "Training_Best_F1": 0.2594656790474473,
+            "Heldout_F1": 0.27258320126782887
+        },
+        {
+            "Heldout_Fold": 3,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25515851434748527,
+            "Heldout_F1": 0.26666666666666666
+        },
+        {
+            "Heldout_Fold": 3,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13015832,
+            "Training_Best_F1": 0.26856724172344676,
+            "Heldout_F1": 0.27714932126696834
+        },
+        {
+            "Heldout_Fold": 3,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13601147,
+            "Training_Best_F1": 0.28224900220827365,
+            "Heldout_F1": 0.28365068942875904
+        },
+        {
+            "Heldout_Fold": 3,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.106457494,
+            "Training_Best_F1": 0.25321866571643153,
+            "Heldout_F1": 0.27178257394084726
+        },
+        {
+            "Heldout_Fold": 4,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1180053108276226,
+            "Training_Best_F1": 0.260627970810343,
+            "Heldout_F1": 0.26371571072319205
+        },
+        {
+            "Heldout_Fold": 4,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.2562977099232814,
+            "Heldout_F1": 0.2567567567567568
+        },
+        {
+            "Heldout_Fold": 4,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13186161,
+            "Training_Best_F1": 0.26930853214679257,
+            "Heldout_F1": 0.27097163548581776
+        },
+        {
+            "Heldout_Fold": 4,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13793215,
+            "Training_Best_F1": 0.28259412576341286,
+            "Heldout_F1": 0.27957799547852297
+        },
+        {
+            "Heldout_Fold": 4,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.11878265,
+            "Training_Best_F1": 0.2547916300330472,
+            "Heldout_F1": 0.2530454042081949
+        },
+        {
+            "Heldout_Fold": 5,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1173040525855683,
+            "Training_Best_F1": 0.2612409774183203,
+            "Heldout_F1": 0.2573240712775597
+        },
+        {
+            "Heldout_Fold": 5,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.2569608155459682,
+            "Heldout_F1": 0.2507237984944991
+        },
+        {
+            "Heldout_Fold": 5,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.12909088,
+            "Training_Best_F1": 0.2708632623739079,
+            "Heldout_F1": 0.25546116504854366
+        },
+        {
+            "Heldout_Fold": 5,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13808598,
+            "Training_Best_F1": 0.28172588832443596,
+            "Heldout_F1": 0.2877906976744186
+        },
+        {
+            "Heldout_Fold": 5,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.108190194,
+            "Training_Best_F1": 0.2551444606107661,
+            "Heldout_F1": 0.24927536231884057
+        },
+        {
+            "Heldout_Fold": 6,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1173253184297575,
+            "Training_Best_F1": 0.2617641202624322,
+            "Heldout_F1": 0.25245608812146475
+        },
+        {
+            "Heldout_Fold": 6,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25675244237238887,
+            "Heldout_F1": 0.2526973310618967
+        },
+        {
+            "Heldout_Fold": 6,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13408186,
+            "Training_Best_F1": 0.26971957452646467,
+            "Heldout_F1": 0.2677746999076639
+        },
+        {
+            "Heldout_Fold": 6,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13609882,
+            "Training_Best_F1": 0.28191653786664805,
+            "Heldout_F1": 0.2864957264957265
+        },
+        {
+            "Heldout_Fold": 6,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.10638338,
+            "Training_Best_F1": 0.25631919782711504,
+            "Heldout_F1": 0.24337299102483825
+        },
+        {
+            "Heldout_Fold": 7,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1250434816958714,
+            "Training_Best_F1": 0.2614776527815748,
+            "Heldout_F1": 0.25484199796126406
+        },
+        {
+            "Heldout_Fold": 7,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25711644512409537,
+            "Heldout_F1": 0.24935214511949322
+        },
+        {
+            "Heldout_Fold": 7,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.1524573,
+            "Training_Best_F1": 0.2701851775131217,
+            "Heldout_F1": 0.2659785629217944
+        },
+        {
+            "Heldout_Fold": 7,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.13596728,
+            "Training_Best_F1": 0.28241919308759045,
+            "Heldout_F1": 0.282129535435741
+        },
+        {
+            "Heldout_Fold": 7,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+            ],
+            "Threshold": 0.11877818,
+            "Training_Best_F1": 0.2550954097001149,
+            "Heldout_F1": 0.2509662458129348
+        },
+        {
+            "Heldout_Fold": 8,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+            ],
+            "Threshold": 0.1173040525855683,
+            "Training_Best_F1": 0.2605463175010186,
+            "Heldout_F1": 0.26359338061465726
+        },
+        {
+            "Heldout_Fold": 8,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25499457458313723,
+            "Heldout_F1": 0.26837606837606837
+        },
+        {
+            "Heldout_Fold": 8,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+            ],
+            "Threshold": 0.15246896,
+            "Training_Best_F1": 0.2695023607566667,
+            "Heldout_F1": 0.271759089239809
+        },
+        {
+            "Heldout_Fold": 8,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+            ],
+            "Threshold": 0.13608997,
+            "Training_Best_F1": 0.28161074861931557,
+            "Heldout_F1": 0.28974535443909155
+        },
+        {
+            "Heldout_Fold": 8,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+            ],
+            "Threshold": 0.10639816,
+            "Training_Best_F1": 0.2543234994910208,
+            "Heldout_F1": 0.25916561314791403
+        },
+        {
+            "Heldout_Fold": 9,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "Threshold": 0.1180803105147773,
+            "Training_Best_F1": 0.26150578239280664,
+            "Heldout_F1": 0.2551561579257513
+        },
+        {
+            "Heldout_Fold": 9,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.2570817232455536,
+            "Heldout_F1": 0.24978759558198815
+        },
+        {
+            "Heldout_Fold": 9,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "Threshold": 0.1524573,
+            "Training_Best_F1": 0.27049489988621617,
+            "Heldout_F1": 0.2638447971781305
+        },
+        {
+            "Heldout_Fold": 9,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "Threshold": 0.13809368,
+            "Training_Best_F1": 0.2825482564138944,
+            "Heldout_F1": 0.2798708288482239
+        },
+        {
+            "Heldout_Fold": 9,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "Threshold": 0.10638338,
+            "Training_Best_F1": 0.2544578807129329,
+            "Heldout_F1": 0.2589395807644883
+        },
+        {
+            "Heldout_Fold": 10,
+            "Model": "Logistic Regression",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "Threshold": 0.1179923689833728,
+            "Training_Best_F1": 0.2622104522137427,
+            "Heldout_F1": 0.2491561828781835
+        },
+        {
+            "Heldout_Fold": 10,
+            "Model": "Random Forest",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "Threshold": 0.1466666666666666,
+            "Training_Best_F1": 0.25643633589688913,
+            "Heldout_F1": 0.25547013601419283
+        },
+        {
+            "Heldout_Fold": 10,
+            "Model": "ANN",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "Threshold": 0.13408186,
+            "Training_Best_F1": 0.270878348252161,
+            "Heldout_F1": 0.25656167979002625
+        },
+        {
+            "Heldout_Fold": 10,
+            "Model": "XGBoost",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "Threshold": 0.13816713,
+            "Training_Best_F1": 0.28427603155055564,
+            "Heldout_F1": 0.263760620613225
+        },
+        {
+            "Heldout_Fold": 10,
+            "Model": "Hybrid CNN-LSTM",
+            "Training_Folds": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "Threshold": 0.10648166,
+            "Training_Best_F1": 0.2559999999996695,
+            "Heldout_F1": 0.24356435643564356
+        }
+    ]
+}
