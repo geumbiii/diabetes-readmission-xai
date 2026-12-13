@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N diabetes_21_test
+#PBS -q training
+#PBS -l select=1:ncpus=2:mem=8gb
+#PBS -l walltime=02:00:00
+#PBS -j oe
+#PBS -o /mmfs1/scratch/geumbi.lee/diabetes_xai/logs/21_independent_test.log
+#PBS -W group_list=x-ccast-prj-training
+
+cd /mmfs1/scratch/geumbi.lee/diabetes_xai || exit 1
+
+module purge
+
+source /mmfs1/apps/pyenvs/anaconda3-2022.05/etc/profile.d/conda.sh
+conda activate pytorch
+
+export PYTHONPATH="$HOME/.local/pytorch-packages"
+export PYTHONNOUSERSITE=1
+
+python -u scripts/21_independent_test_evaluation.py

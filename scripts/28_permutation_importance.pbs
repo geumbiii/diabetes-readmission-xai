@@ -1,0 +1,35 @@
+
+#!/bin/bash
+#PBS -N diabetes_exp28
+#PBS -q training
+#PBS -l select=1:ncpus=2:mem=32gb
+#PBS -l walltime=08:00:00
+#PBS -j oe
+#PBS -o /mmfs1/scratch/geumbi.lee/diabetes_xai/logs/28_permutation_importance.log
+#PBS -W group_list=x-ccast-prj-training
+
+cd /mmfs1/scratch/geumbi.lee/diabetes_xai || exit 1
+
+module purge
+
+source /mmfs1/apps/pyenvs/anaconda3-2022.05/etc/profile.d/conda.sh
+conda activate pytorch
+
+export PYTHONPATH="$HOME/.local/pytorch-packages"
+export PYTHONNOUSERSITE=1
+
+echo "=========================================="
+echo "Experiment 28: Permutation Feature Importance"
+echo "Start time: $(date)"
+echo "=========================================="
+
+python -u scripts/28_permutation_importance.py
+
+STATUS=$?
+
+echo "=========================================="
+echo "End time: $(date)"
+echo "Exit status: $STATUS"
+echo "=========================================="
+
+exit $STATUS
