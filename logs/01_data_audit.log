@@ -1,0 +1,133 @@
+===== DATA AUDIT START =====
+gpu0001
+/mmfs1/scratch/geumbi.lee/diabetes_xai/scripts/01_data_audit.py:11: DtypeWarning: Columns (10) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(
+============================================================
+DATASET OVERVIEW
+============================================================
+Rows: 101,766
+Columns: 50
+Unique patients: 71,518
+
+Column names:
+['encounter_id', 'patient_nbr', 'race', 'gender', 'age', 'weight', 'admission_type_id', 'discharge_disposition_id', 'admission_source_id', 'time_in_hospital', 'payer_code', 'medical_specialty', 'num_lab_procedures', 'num_procedures', 'num_medications', 'number_outpatient', 'number_emergency', 'number_inpatient', 'diag_1', 'diag_2', 'diag_3', 'number_diagnoses', 'max_glu_serum', 'A1Cresult', 'metformin', 'repaglinide', 'nateglinide', 'chlorpropamide', 'glimepiride', 'acetohexamide', 'glipizide', 'glyburide', 'tolbutamide', 'pioglitazone', 'rosiglitazone', 'acarbose', 'miglitol', 'troglitazone', 'tolazamide', 'examide', 'citoglipton', 'insulin', 'glyburide-metformin', 'glipizide-metformin', 'glimepiride-pioglitazone', 'metformin-rosiglitazone', 'metformin-pioglitazone', 'change', 'diabetesMed', 'readmitted']
+
+Data types:
+encounter_id                 int64
+patient_nbr                  int64
+race                        object
+gender                      object
+age                         object
+weight                      object
+admission_type_id            int64
+discharge_disposition_id     int64
+admission_source_id          int64
+time_in_hospital             int64
+payer_code                  object
+medical_specialty           object
+num_lab_procedures           int64
+num_procedures               int64
+num_medications              int64
+number_outpatient            int64
+number_emergency             int64
+number_inpatient             int64
+diag_1                      object
+diag_2                      object
+diag_3                      object
+number_diagnoses             int64
+max_glu_serum               object
+A1Cresult                   object
+metformin                   object
+repaglinide                 object
+nateglinide                 object
+chlorpropamide              object
+glimepiride                 object
+acetohexamide               object
+glipizide                   object
+glyburide                   object
+tolbutamide                 object
+pioglitazone                object
+rosiglitazone               object
+acarbose                    object
+miglitol                    object
+troglitazone                object
+tolazamide                  object
+examide                     object
+citoglipton                 object
+insulin                     object
+glyburide-metformin         object
+glipizide-metformin         object
+glimepiride-pioglitazone    object
+metformin-rosiglitazone     object
+metformin-pioglitazone      object
+change                      object
+diabetesMed                 object
+readmitted                  object
+
+Missing values:
+                          Missing_Count  Missing_Rate_Percent
+weight                            98569                 96.86
+medical_specialty                 49949                 49.08
+payer_code                        40256                 39.56
+race                               2273                  2.23
+diag_3                             1423                  1.40
+diag_2                              358                  0.35
+diag_1                               21                  0.02
+encounter_id                          0                  0.00
+tolazamide                            0                  0.00
+glyburide                             0                  0.00
+tolbutamide                           0                  0.00
+pioglitazone                          0                  0.00
+rosiglitazone                         0                  0.00
+acarbose                              0                  0.00
+miglitol                              0                  0.00
+troglitazone                          0                  0.00
+citoglipton                           0                  0.00
+examide                               0                  0.00
+acetohexamide                         0                  0.00
+insulin                               0                  0.00
+glyburide-metformin                   0                  0.00
+glipizide-metformin                   0                  0.00
+glimepiride-pioglitazone              0                  0.00
+metformin-rosiglitazone               0                  0.00
+metformin-pioglitazone                0                  0.00
+change                                0                  0.00
+diabetesMed                           0                  0.00
+glipizide                             0                  0.00
+repaglinide                           0                  0.00
+glimepiride                           0                  0.00
+num_medications                       0                  0.00
+gender                                0                  0.00
+age                                   0                  0.00
+admission_type_id                     0                  0.00
+discharge_disposition_id              0                  0.00
+admission_source_id                   0                  0.00
+time_in_hospital                      0                  0.00
+num_lab_procedures                    0                  0.00
+num_procedures                        0                  0.00
+number_outpatient                     0                  0.00
+chlorpropamide                        0                  0.00
+number_emergency                      0                  0.00
+number_inpatient                      0                  0.00
+number_diagnoses                      0                  0.00
+max_glu_serum                         0                  0.00
+A1Cresult                             0                  0.00
+metformin                             0                  0.00
+patient_nbr                           0                  0.00
+nateglinide                           0                  0.00
+readmitted                            0                  0.00
+
+Original readmission distribution:
+readmitted
+NO     54864
+>30    35545
+<30    11357
+
+Readmission percentages:
+readmitted
+NO     53.91
+>30    34.93
+<30    11.16
+
+DATA AUDIT COMPLETED
+===== DATA AUDIT END =====

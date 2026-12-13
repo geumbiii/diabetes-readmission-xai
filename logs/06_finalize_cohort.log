@@ -1,0 +1,56 @@
+===== JOB START =====
+Tue Dec  1 00:53:33 CST 2026
+gpu0001
+=================================================================
+FINAL COHORT CONSTRUCTION
+=================================================================
+Original records: 101,766
+
+[1] Discharge exclusion
+Excluded records: 2,423
+Remaining records: 99,343
+
+[2] Gender exclusion
+Excluded records: 3
+Remaining records: 99,340
+
+[3] Duplicate encounter check
+Duplicate encounter records: 0
+Remaining records: 99,340
+
+=================================================================
+FINAL COHORT SUMMARY
+=================================================================
+Original records: 101,766
+Discharge exclusions: 2,423
+Gender exclusions: 3
+Duplicate encounters removed: 0
+Final records: 99,340
+Unique patients: 69,987
+Number of columns: 51
+
+Target distribution
+                                   Count  Percentage (%)
+Not readmitted within 30 days (0)  88026           88.61
+Readmitted within 30 days (1)      11314           11.39
+
+Missing values in final cohort
+weight               96215
+medical_specialty    48614
+payer_code           39397
+race                  2232
+diag_3                1419
+diag_2                 356
+diag_1                  20
+dtype: int64
+
+Validation
+Unique encounter IDs: True
+Unique patients: 69,987
+Target prevalence: 0.1139
+
+Saved to: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/cohort_99340.csv
+
+Cohort construction completed successfully.
+===== JOB END =====
+Tue Dec  1 00:53:35 CST 2026

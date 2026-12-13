@@ -1,0 +1,195 @@
+==========================================
+Experiment 26: LIME Analysis
+Start time: Sat Dec 12 19:19:34 CST 2026
+==========================================
+======================================================================
+EXPERIMENT 26: LIME ANALYSIS
+======================================================================
+
+Loading datasets
+Development records: 79309
+Independent test records: 20031
+Positive cases: 2319
+Positive prevalence: 0.1158
+
+Development-selected threshold: 0.13608997
+
+LIME encoding completed.
+Development shape: (79309, 18)
+Test shape: (20031, 18)
+
+Loading fold models and preprocessors
+Fold 1: input features = 81
+Fold 2: input features = 81
+Fold 3: input features = 81
+Fold 4: input features = 80
+Fold 5: input features = 80
+Fold 6: input features = 81
+Fold 7: input features = 81
+Fold 8: input features = 81
+Fold 9: input features = 79
+Fold 10: input features = 81
+
+Validating predictions against Experiment 21
+Predicting all independent test records...
+Maximum prediction difference: 9.71445146547012e-17
+Mean prediction difference: 4.128505041758352e-17
+Prediction validation passed.
+
+Initializing LIME Tabular Explainer
+
+Checking categorical values missing from LIME background
+discharge_disposition_id: 4 category/categories missing from background
+  Added LIME support category: discharge_disposition_id = 17
+  Added LIME support category: discharge_disposition_id = 12
+  Added LIME support category: discharge_disposition_id = 9
+  Added LIME support category: discharge_disposition_id = 27
+admission_source_id: 4 category/categories missing from background
+  Added LIME support category: admission_source_id = 10
+  Added LIME support category: admission_source_id = 14
+  Added LIME support category: admission_source_id = 25
+  Added LIME support category: admission_source_id = 11
+
+Synthetic categorical support rows: 8
+Final LIME background size: 5008
+
+Verifying LIME background categories
+discharge_disposition_id: all test categories represented.
+admission_type_id: all test categories represented.
+admission_source_id: all test categories represented.
+max_glu_serum: all test categories represented.
+A1Cresult: all test categories represented.
+age: all test categories represented.
+gender: all test categories represented.
+insulin: all test categories represented.
+diabetesMed: all test categories represented.
+change: all test categories represented.
+LIME explainer initialized.
+
+Preparing independent test predictions
+
+Prediction distribution
+case_type
+TN    14095
+FP     3617
+FN     1343
+TP      976
+
+Global explanation sample: 50
+Global explanation 1/50 | TN | encounter_id=13847514
+Global explanation 2/50 | TN | encounter_id=21337074
+Global explanation 3/50 | TN | encounter_id=28418268
+Global explanation 4/50 | TN | encounter_id=29553660
+Global explanation 5/50 | TN | encounter_id=42583686
+Global explanation 6/50 | FP | encounter_id=49800144
+Global explanation 7/50 | TN | encounter_id=57375990
+Global explanation 8/50 | TN | encounter_id=62324574
+Global explanation 9/50 | TN | encounter_id=71002020
+Global explanation 10/50 | TN | encounter_id=76015710
+Global explanation 11/50 | TN | encounter_id=79213164
+Global explanation 12/50 | TN | encounter_id=81070614
+Global explanation 13/50 | TN | encounter_id=86092194
+Global explanation 14/50 | FN | encounter_id=92994276
+Global explanation 15/50 | TN | encounter_id=97229232
+Global explanation 16/50 | TP | encounter_id=103203264
+Global explanation 17/50 | FP | encounter_id=111121728
+Global explanation 18/50 | TN | encounter_id=114245958
+Global explanation 19/50 | TN | encounter_id=117231726
+Global explanation 20/50 | FP | encounter_id=126387444
+Global explanation 21/50 | TN | encounter_id=132417006
+Global explanation 22/50 | TN | encounter_id=144796572
+Global explanation 23/50 | TN | encounter_id=151801470
+Global explanation 24/50 | TN | encounter_id=158313234
+Global explanation 25/50 | FP | encounter_id=161477622
+Global explanation 26/50 | TP | encounter_id=164268534
+Global explanation 27/50 | TN | encounter_id=171038688
+Global explanation 28/50 | TN | encounter_id=178163514
+Global explanation 29/50 | TN | encounter_id=178233312
+Global explanation 30/50 | TN | encounter_id=183050508
+Global explanation 31/50 | FP | encounter_id=188253642
+Global explanation 32/50 | TN | encounter_id=198876432
+Global explanation 33/50 | TN | encounter_id=198916944
+Global explanation 34/50 | TN | encounter_id=207490686
+Global explanation 35/50 | TN | encounter_id=214172436
+Global explanation 36/50 | FP | encounter_id=240146250
+Global explanation 37/50 | TN | encounter_id=240256842
+Global explanation 38/50 | TN | encounter_id=243448452
+Global explanation 39/50 | TN | encounter_id=256444518
+Global explanation 40/50 | TN | encounter_id=265692348
+Global explanation 41/50 | FN | encounter_id=269291862
+Global explanation 42/50 | FN | encounter_id=272093406
+Global explanation 43/50 | TN | encounter_id=284712966
+Global explanation 44/50 | TP | encounter_id=289053984
+Global explanation 45/50 | TN | encounter_id=326697386
+Global explanation 46/50 | FP | encounter_id=329109128
+Global explanation 47/50 | TN | encounter_id=354405632
+Global explanation 48/50 | FP | encounter_id=359589296
+Global explanation 49/50 | TN | encounter_id=373696838
+Global explanation 50/50 | TN | encounter_id=436066016
+
+Generating representative explanations
+Explaining TP: encounter_id=309563132
+Explaining TN: encounter_id=20094924
+Explaining FP: encounter_id=243967338
+Explaining FN: encounter_id=117434652
+
+Aggregating global LIME importance
+
+======================================================================
+EXPERIMENT 26: LIME ANALYSIS COMPLETED
+======================================================================
+
+Top 18 original features
+ Rank                  Feature  Mean_Abs_LIME_Weight  Mean_LIME_Weight  Positive_Weight_Rate  Negative_Weight_Rate  Explanation_Count
+    1         number_inpatient              0.051752         -0.016050                  0.46                  0.54                 50
+    2 discharge_disposition_id              0.036272         -0.018091                  0.32                  0.68                 50
+    3         number_emergency              0.022100         -0.012504                  0.22                  0.78                 50
+    4              diabetesMed              0.007808          0.004137                  0.74                  0.26                 50
+    5         number_diagnoses              0.007047         -0.000038                  0.56                  0.44                 50
+    6         time_in_hospital              0.006085         -0.000404                  0.46                  0.54                 50
+    7            max_glu_serum              0.003976         -0.002597                  0.26                  0.74                 50
+    8                      age              0.003964          0.000768                  0.52                  0.48                 50
+    9                  insulin              0.003834         -0.001338                  0.32                  0.68                 50
+   10       num_lab_procedures              0.003396          0.000437                  0.68                  0.32                 50
+   11        number_outpatient              0.003009         -0.001817                  0.26                  0.74                 50
+   12                A1Cresult              0.002429          0.000187                  0.60                  0.40                 50
+   13        admission_type_id              0.002203          0.000248                  0.56                  0.44                 50
+   14          num_medications              0.002187         -0.000128                  0.44                  0.56                 50
+   15                   change              0.001938         -0.000241                  0.36                  0.64                 50
+   16                   gender              0.001934          0.000194                  0.58                  0.42                 50
+   17      admission_source_id              0.001840          0.000333                  0.54                  0.46                 50
+   18           num_procedures              0.001721         -0.000239                  0.44                  0.56                 50
+
+Representative cases
+Case_Type  encounter_id  Actual_Target  Predicted_Probability  LIME_Local_R2
+       TP     309563132              1                 0.7606         0.5654
+       TN      20094924              0                 0.0286         0.4883
+       FP     243967338              0                 0.7455         0.5570
+       FN     117434652              1                 0.0323         0.4860
+
+Saved files
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/26_test_predictions.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/26_lime_global_importance_18_features.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/26_lime_local_explanation_weights.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/26_lime_representative_cases.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/26_lime_config.json
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/figures/26_lime_global_importance.png
+
+Individual HTML explanations:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/individual_explanations/26_lime_FN_encounter_117434652.html
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/individual_explanations/26_lime_FP_encounter_243967338.html
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/individual_explanations/26_lime_TN_encounter_20094924.html
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/individual_explanations/26_lime_TP_encounter_309563132.html
+
+Figures:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/figures/26_lime_FN_encounter_117434652.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/figures/26_lime_FP_encounter_243967338.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/figures/26_lime_TN_encounter_20094924.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/figures/26_lime_TP_encounter_309563132.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/26_lime/figures/26_lime_global_importance.png
+
+EXPERIMENT 26 COMPLETED.
+==========================================
+End time: Sat Dec 12 19:19:59 CST 2026
+Exit status: 0
+==========================================

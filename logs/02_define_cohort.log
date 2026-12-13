@@ -1,0 +1,28 @@
+===== COHORT DEFINITION START =====
+gpu0001
+============================================================
+STUDY POPULATION DEFINITION
+============================================================
+Original records: 101,766
+Original unique patients: 71,518
+
+STUDY POPULATION
+Excluded records: 2,423
+Remaining records: 99,343
+Remaining unique patients: 69,990
+
+Original readmission labels after exclusion:
+readmitted
+NO     52527
+>30    35502
+<30    11314
+
+Binary target distribution:
+                                   Count  Percentage (%)
+Not readmitted within 30 days (0)  88029           88.61
+Readmitted within 30 days (1)      11314           11.39
+
+Positive class prevalence: 0.1139
+
+COHORT DEFINITION COMPLETED
+===== COHORT DEFINITION END =====

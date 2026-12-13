@@ -1,0 +1,290 @@
+==========================================
+Experiment 28: Permutation Feature Importance
+Start time: Sat Dec 12 19:47:04 CST 2026
+==========================================
+=================================================================
+EXPERIMENT 28: PERMUTATION FEATURE IMPORTANCE
+=================================================================
+Folds: 10
+Repeats per feature: 10
+Features: 18
+
+Loading independent test data...
+Test records: 20,031
+Positive records: 2,319
+Positive prevalence: 0.1158
+
+Development-selected threshold: 0.13608997
+
+Loading 10-fold XGBoost models...
+  Loaded fold 1
+  Loaded fold 2
+  Loaded fold 3
+  Loaded fold 4
+  Loaded fold 5
+  Loaded fold 6
+  Loaded fold 7
+  Loaded fold 8
+  Loaded fold 9
+  Loaded fold 10
+
+Calculating original ensemble predictions...
+
+Prediction validation
+Maximum absolute difference: 9.71445146547012e-17
+Mean absolute difference: 4.128505041758352e-17
+Prediction validation: PASS
+
+Baseline metrics
+  Accuracy: 0.752384
+  Precision: 0.212497
+  Recall: 0.420871
+  F1: 0.282407
+  ROC_AUC: 0.660466
+  PR_AUC: 0.220450
+  Brier_Score: 0.098113
+
+Permuting feature: number_inpatient
+  Repeat 1/10 | PR-AUC drop: 0.073938 | Progress: 1/180
+  Repeat 2/10 | PR-AUC drop: 0.075924 | Progress: 2/180
+  Repeat 3/10 | PR-AUC drop: 0.076500 | Progress: 3/180
+  Repeat 4/10 | PR-AUC drop: 0.071335 | Progress: 4/180
+  Repeat 5/10 | PR-AUC drop: 0.073105 | Progress: 5/180
+  Repeat 6/10 | PR-AUC drop: 0.074627 | Progress: 6/180
+  Repeat 7/10 | PR-AUC drop: 0.072865 | Progress: 7/180
+  Repeat 8/10 | PR-AUC drop: 0.075793 | Progress: 8/180
+  Repeat 9/10 | PR-AUC drop: 0.066725 | Progress: 9/180
+  Repeat 10/10 | PR-AUC drop: 0.073646 | Progress: 10/180
+
+Permuting feature: number_outpatient
+  Repeat 1/10 | PR-AUC drop: -0.000053 | Progress: 11/180
+  Repeat 2/10 | PR-AUC drop: -0.000203 | Progress: 12/180
+  Repeat 3/10 | PR-AUC drop: -0.000029 | Progress: 13/180
+  Repeat 4/10 | PR-AUC drop: 0.000305 | Progress: 14/180
+  Repeat 5/10 | PR-AUC drop: -0.000102 | Progress: 15/180
+  Repeat 6/10 | PR-AUC drop: -0.000128 | Progress: 16/180
+  Repeat 7/10 | PR-AUC drop: -0.000430 | Progress: 17/180
+  Repeat 8/10 | PR-AUC drop: 0.000355 | Progress: 18/180
+  Repeat 9/10 | PR-AUC drop: 0.000076 | Progress: 19/180
+  Repeat 10/10 | PR-AUC drop: -0.000037 | Progress: 20/180
+
+Permuting feature: number_emergency
+  Repeat 1/10 | PR-AUC drop: 0.001255 | Progress: 21/180
+  Repeat 2/10 | PR-AUC drop: -0.000877 | Progress: 22/180
+  Repeat 3/10 | PR-AUC drop: -0.000473 | Progress: 23/180
+  Repeat 4/10 | PR-AUC drop: 0.002353 | Progress: 24/180
+  Repeat 5/10 | PR-AUC drop: 0.000886 | Progress: 25/180
+  Repeat 6/10 | PR-AUC drop: -0.000016 | Progress: 26/180
+  Repeat 7/10 | PR-AUC drop: 0.000337 | Progress: 27/180
+  Repeat 8/10 | PR-AUC drop: 0.000145 | Progress: 28/180
+  Repeat 9/10 | PR-AUC drop: -0.000500 | Progress: 29/180
+  Repeat 10/10 | PR-AUC drop: -0.001144 | Progress: 30/180
+
+Permuting feature: num_lab_procedures
+  Repeat 1/10 | PR-AUC drop: 0.000456 | Progress: 31/180
+  Repeat 2/10 | PR-AUC drop: -0.000481 | Progress: 32/180
+  Repeat 3/10 | PR-AUC drop: 0.000955 | Progress: 33/180
+  Repeat 4/10 | PR-AUC drop: 0.000434 | Progress: 34/180
+  Repeat 5/10 | PR-AUC drop: 0.000653 | Progress: 35/180
+  Repeat 6/10 | PR-AUC drop: 0.000262 | Progress: 36/180
+  Repeat 7/10 | PR-AUC drop: 0.000611 | Progress: 37/180
+  Repeat 8/10 | PR-AUC drop: 0.000639 | Progress: 38/180
+  Repeat 9/10 | PR-AUC drop: -0.001344 | Progress: 39/180
+  Repeat 10/10 | PR-AUC drop: 0.000069 | Progress: 40/180
+
+Permuting feature: num_procedures
+  Repeat 1/10 | PR-AUC drop: 0.000472 | Progress: 41/180
+  Repeat 2/10 | PR-AUC drop: 0.000727 | Progress: 42/180
+  Repeat 3/10 | PR-AUC drop: 0.000599 | Progress: 43/180
+  Repeat 4/10 | PR-AUC drop: 0.001460 | Progress: 44/180
+  Repeat 5/10 | PR-AUC drop: 0.000896 | Progress: 45/180
+  Repeat 6/10 | PR-AUC drop: 0.000866 | Progress: 46/180
+  Repeat 7/10 | PR-AUC drop: 0.000115 | Progress: 47/180
+  Repeat 8/10 | PR-AUC drop: 0.000667 | Progress: 48/180
+  Repeat 9/10 | PR-AUC drop: 0.001542 | Progress: 49/180
+  Repeat 10/10 | PR-AUC drop: 0.000254 | Progress: 50/180
+
+Permuting feature: num_medications
+  Repeat 1/10 | PR-AUC drop: -0.000903 | Progress: 51/180
+  Repeat 2/10 | PR-AUC drop: -0.001938 | Progress: 52/180
+  Repeat 3/10 | PR-AUC drop: -0.000771 | Progress: 53/180
+  Repeat 4/10 | PR-AUC drop: -0.000427 | Progress: 54/180
+  Repeat 5/10 | PR-AUC drop: 0.000131 | Progress: 55/180
+  Repeat 6/10 | PR-AUC drop: -0.001106 | Progress: 56/180
+  Repeat 7/10 | PR-AUC drop: -0.000226 | Progress: 57/180
+  Repeat 8/10 | PR-AUC drop: -0.000236 | Progress: 58/180
+  Repeat 9/10 | PR-AUC drop: -0.001370 | Progress: 59/180
+  Repeat 10/10 | PR-AUC drop: -0.000679 | Progress: 60/180
+
+Permuting feature: number_diagnoses
+  Repeat 1/10 | PR-AUC drop: 0.002298 | Progress: 61/180
+  Repeat 2/10 | PR-AUC drop: 0.002638 | Progress: 62/180
+  Repeat 3/10 | PR-AUC drop: 0.001951 | Progress: 63/180
+  Repeat 4/10 | PR-AUC drop: 0.003461 | Progress: 64/180
+  Repeat 5/10 | PR-AUC drop: 0.003007 | Progress: 65/180
+  Repeat 6/10 | PR-AUC drop: 0.002072 | Progress: 66/180
+  Repeat 7/10 | PR-AUC drop: 0.001428 | Progress: 67/180
+  Repeat 8/10 | PR-AUC drop: 0.003916 | Progress: 68/180
+  Repeat 9/10 | PR-AUC drop: 0.002582 | Progress: 69/180
+  Repeat 10/10 | PR-AUC drop: 0.003720 | Progress: 70/180
+
+Permuting feature: time_in_hospital
+  Repeat 1/10 | PR-AUC drop: 0.001706 | Progress: 71/180
+  Repeat 2/10 | PR-AUC drop: 0.000990 | Progress: 72/180
+  Repeat 3/10 | PR-AUC drop: -0.000197 | Progress: 73/180
+  Repeat 4/10 | PR-AUC drop: 0.000697 | Progress: 74/180
+  Repeat 5/10 | PR-AUC drop: 0.001046 | Progress: 75/180
+  Repeat 6/10 | PR-AUC drop: 0.000623 | Progress: 76/180
+  Repeat 7/10 | PR-AUC drop: 0.000618 | Progress: 77/180
+  Repeat 8/10 | PR-AUC drop: 0.001824 | Progress: 78/180
+  Repeat 9/10 | PR-AUC drop: 0.001028 | Progress: 79/180
+  Repeat 10/10 | PR-AUC drop: 0.001430 | Progress: 80/180
+
+Permuting feature: discharge_disposition_id
+  Repeat 1/10 | PR-AUC drop: 0.030763 | Progress: 81/180
+  Repeat 2/10 | PR-AUC drop: 0.034097 | Progress: 82/180
+  Repeat 3/10 | PR-AUC drop: 0.032420 | Progress: 83/180
+  Repeat 4/10 | PR-AUC drop: 0.032033 | Progress: 84/180
+  Repeat 5/10 | PR-AUC drop: 0.030511 | Progress: 85/180
+  Repeat 6/10 | PR-AUC drop: 0.029441 | Progress: 86/180
+  Repeat 7/10 | PR-AUC drop: 0.034191 | Progress: 87/180
+  Repeat 8/10 | PR-AUC drop: 0.033957 | Progress: 88/180
+  Repeat 9/10 | PR-AUC drop: 0.032726 | Progress: 89/180
+  Repeat 10/10 | PR-AUC drop: 0.028615 | Progress: 90/180
+
+Permuting feature: admission_type_id
+  Repeat 1/10 | PR-AUC drop: 0.002103 | Progress: 91/180
+  Repeat 2/10 | PR-AUC drop: 0.002086 | Progress: 92/180
+  Repeat 3/10 | PR-AUC drop: 0.001823 | Progress: 93/180
+  Repeat 4/10 | PR-AUC drop: 0.001849 | Progress: 94/180
+  Repeat 5/10 | PR-AUC drop: 0.002014 | Progress: 95/180
+  Repeat 6/10 | PR-AUC drop: 0.002811 | Progress: 96/180
+  Repeat 7/10 | PR-AUC drop: 0.002977 | Progress: 97/180
+  Repeat 8/10 | PR-AUC drop: 0.001842 | Progress: 98/180
+  Repeat 9/10 | PR-AUC drop: 0.002658 | Progress: 99/180
+  Repeat 10/10 | PR-AUC drop: 0.002880 | Progress: 100/180
+
+Permuting feature: admission_source_id
+  Repeat 1/10 | PR-AUC drop: 0.001274 | Progress: 101/180
+  Repeat 2/10 | PR-AUC drop: 0.002073 | Progress: 102/180
+  Repeat 3/10 | PR-AUC drop: 0.001398 | Progress: 103/180
+  Repeat 4/10 | PR-AUC drop: 0.001377 | Progress: 104/180
+  Repeat 5/10 | PR-AUC drop: 0.001681 | Progress: 105/180
+  Repeat 6/10 | PR-AUC drop: 0.001072 | Progress: 106/180
+  Repeat 7/10 | PR-AUC drop: 0.002029 | Progress: 107/180
+  Repeat 8/10 | PR-AUC drop: 0.002491 | Progress: 108/180
+  Repeat 9/10 | PR-AUC drop: 0.001485 | Progress: 109/180
+  Repeat 10/10 | PR-AUC drop: 0.002358 | Progress: 110/180
+
+Permuting feature: max_glu_serum
+  Repeat 1/10 | PR-AUC drop: 0.000174 | Progress: 111/180
+  Repeat 2/10 | PR-AUC drop: 0.000170 | Progress: 112/180
+  Repeat 3/10 | PR-AUC drop: 0.000074 | Progress: 113/180
+  Repeat 4/10 | PR-AUC drop: 0.000073 | Progress: 114/180
+  Repeat 5/10 | PR-AUC drop: 0.000094 | Progress: 115/180
+  Repeat 6/10 | PR-AUC drop: 0.000177 | Progress: 116/180
+  Repeat 7/10 | PR-AUC drop: 0.000300 | Progress: 117/180
+  Repeat 8/10 | PR-AUC drop: 0.000097 | Progress: 118/180
+  Repeat 9/10 | PR-AUC drop: 0.000153 | Progress: 119/180
+  Repeat 10/10 | PR-AUC drop: -0.000044 | Progress: 120/180
+
+Permuting feature: A1Cresult
+  Repeat 1/10 | PR-AUC drop: 0.000335 | Progress: 121/180
+  Repeat 2/10 | PR-AUC drop: 0.000299 | Progress: 122/180
+  Repeat 3/10 | PR-AUC drop: 0.000333 | Progress: 123/180
+  Repeat 4/10 | PR-AUC drop: 0.000292 | Progress: 124/180
+  Repeat 5/10 | PR-AUC drop: 0.000353 | Progress: 125/180
+  Repeat 6/10 | PR-AUC drop: 0.000207 | Progress: 126/180
+  Repeat 7/10 | PR-AUC drop: 0.000185 | Progress: 127/180
+  Repeat 8/10 | PR-AUC drop: 0.000297 | Progress: 128/180
+  Repeat 9/10 | PR-AUC drop: 0.000103 | Progress: 129/180
+  Repeat 10/10 | PR-AUC drop: 0.000141 | Progress: 130/180
+
+Permuting feature: age
+  Repeat 1/10 | PR-AUC drop: 0.001229 | Progress: 131/180
+  Repeat 2/10 | PR-AUC drop: -0.000188 | Progress: 132/180
+  Repeat 3/10 | PR-AUC drop: 0.001387 | Progress: 133/180
+  Repeat 4/10 | PR-AUC drop: 0.002207 | Progress: 134/180
+  Repeat 5/10 | PR-AUC drop: 0.001221 | Progress: 135/180
+  Repeat 6/10 | PR-AUC drop: 0.001253 | Progress: 136/180
+  Repeat 7/10 | PR-AUC drop: 0.000005 | Progress: 137/180
+  Repeat 8/10 | PR-AUC drop: 0.000031 | Progress: 138/180
+  Repeat 9/10 | PR-AUC drop: 0.001391 | Progress: 139/180
+  Repeat 10/10 | PR-AUC drop: 0.002258 | Progress: 140/180
+
+Permuting feature: gender
+  Repeat 1/10 | PR-AUC drop: 0.000132 | Progress: 141/180
+  Repeat 2/10 | PR-AUC drop: 0.000247 | Progress: 142/180
+  Repeat 3/10 | PR-AUC drop: 0.000223 | Progress: 143/180
+  Repeat 4/10 | PR-AUC drop: 0.000134 | Progress: 144/180
+  Repeat 5/10 | PR-AUC drop: -0.000008 | Progress: 145/180
+  Repeat 6/10 | PR-AUC drop: 0.000353 | Progress: 146/180
+  Repeat 7/10 | PR-AUC drop: 0.000461 | Progress: 147/180
+  Repeat 8/10 | PR-AUC drop: 0.000311 | Progress: 148/180
+  Repeat 9/10 | PR-AUC drop: 0.000246 | Progress: 149/180
+  Repeat 10/10 | PR-AUC drop: 0.000227 | Progress: 150/180
+
+Permuting feature: insulin
+  Repeat 1/10 | PR-AUC drop: 0.001695 | Progress: 151/180
+  Repeat 2/10 | PR-AUC drop: 0.001127 | Progress: 152/180
+  Repeat 3/10 | PR-AUC drop: 0.001672 | Progress: 153/180
+  Repeat 4/10 | PR-AUC drop: 0.001754 | Progress: 154/180
+  Repeat 5/10 | PR-AUC drop: 0.001774 | Progress: 155/180
+  Repeat 6/10 | PR-AUC drop: 0.001805 | Progress: 156/180
+  Repeat 7/10 | PR-AUC drop: 0.001178 | Progress: 157/180
+  Repeat 8/10 | PR-AUC drop: 0.000786 | Progress: 158/180
+  Repeat 9/10 | PR-AUC drop: 0.001103 | Progress: 159/180
+  Repeat 10/10 | PR-AUC drop: 0.002509 | Progress: 160/180
+
+Permuting feature: diabetesMed
+  Repeat 1/10 | PR-AUC drop: 0.000942 | Progress: 161/180
+  Repeat 2/10 | PR-AUC drop: 0.000455 | Progress: 162/180
+  Repeat 3/10 | PR-AUC drop: 0.000804 | Progress: 163/180
+  Repeat 4/10 | PR-AUC drop: 0.000993 | Progress: 164/180
+  Repeat 5/10 | PR-AUC drop: 0.000897 | Progress: 165/180
+  Repeat 6/10 | PR-AUC drop: 0.000681 | Progress: 166/180
+  Repeat 7/10 | PR-AUC drop: 0.000370 | Progress: 167/180
+  Repeat 8/10 | PR-AUC drop: 0.001263 | Progress: 168/180
+  Repeat 9/10 | PR-AUC drop: 0.000653 | Progress: 169/180
+  Repeat 10/10 | PR-AUC drop: 0.000789 | Progress: 170/180
+
+Permuting feature: change
+  Repeat 1/10 | PR-AUC drop: 0.000117 | Progress: 171/180
+  Repeat 2/10 | PR-AUC drop: -0.000023 | Progress: 172/180
+  Repeat 3/10 | PR-AUC drop: -0.000211 | Progress: 173/180
+  Repeat 4/10 | PR-AUC drop: -0.000167 | Progress: 174/180
+  Repeat 5/10 | PR-AUC drop: -0.000001 | Progress: 175/180
+  Repeat 6/10 | PR-AUC drop: -0.000064 | Progress: 176/180
+  Repeat 7/10 | PR-AUC drop: -0.000013 | Progress: 177/180
+  Repeat 8/10 | PR-AUC drop: 0.000055 | Progress: 178/180
+  Repeat 9/10 | PR-AUC drop: 0.000059 | Progress: 179/180
+  Repeat 10/10 | PR-AUC drop: 0.000096 | Progress: 180/180
+
+Figure saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/28_permutation_importance/figures/28_permutation_importance_pr_auc.png
+
+=================================================================
+TOP 10 FEATURES BY PR-AUC DROP
+=================================================================
+ Importance_Rank                  Feature  Mean_PR_AUC_Drop  Std_PR_AUC_Drop
+               1         number_inpatient          0.073446         0.002843
+               2 discharge_disposition_id          0.031875         0.001981
+               3         number_diagnoses          0.002707         0.000813
+               4        admission_type_id          0.002304         0.000470
+               5      admission_source_id          0.001724         0.000485
+               6                  insulin          0.001540         0.000496
+               7                      age          0.001080         0.000868
+               8         time_in_hospital          0.000976         0.000594
+               9              diabetesMed          0.000785         0.000262
+              10           num_procedures          0.000760         0.000462
+
+Output files:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/28_permutation_importance/28_permutation_importance_detailed.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/28_permutation_importance/28_permutation_importance_summary.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/28_permutation_importance/28_baseline_metrics.json
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/28_permutation_importance/28_permutation_importance_config.json
+
+EXPERIMENT 28 COMPLETED.
+==========================================
+End time: Sat Dec 12 19:49:28 CST 2026
+Exit status: 0
+==========================================

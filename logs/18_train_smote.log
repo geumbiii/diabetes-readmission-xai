@@ -1,0 +1,220 @@
+========================================
+JOB START
+Fri Dec 11 00:31:42 CST 2026
+gpu0004
+imbalanced-learn: 0.14.0
+========================================
+========================================================================
+EXPERIMENT 18: SMOTE + PATIENT-LEVEL 10-FOLD CV
+Device: cpu SMOTE version: 0.14.0
+Development records: 79309 Unique patients: 56036 Positive rate: 0.1134
+
+========================================================================
+FOLD 1/10
+========================================================================
+Train: 71485 Validation: 7824 Positive train: 8079 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63406, 1: 8079}, after={0: 63406, 1: 63406}
+    Epoch 20/100 Loss: 0.54614
+    Epoch 40/100 Loss: 0.50521
+    Epoch 60/100 Loss: 0.49240
+    Epoch 80/100 Loss: 0.48701
+    Epoch 100/100 Loss: 0.48134
+OneHot SMOTE counts before={0: 63406, 1: 8079}, after={0: 63406, 1: 63406}
+    Epoch 20/100 Loss: 0.52386
+    Epoch 40/100 Loss: 0.46015
+    Epoch 60/100 Loss: 0.41514
+    Epoch 80/100 Loss: 0.38364
+    Epoch 100/100 Loss: 0.35807
+Fold 1 completed in 12.27 minutes.
+
+========================================================================
+FOLD 2/10
+========================================================================
+Train: 71316 Validation: 7993 Positive train: 8084 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63232, 1: 8084}, after={0: 63232, 1: 63232}
+    Epoch 20/100 Loss: 0.55286
+    Epoch 40/100 Loss: 0.50659
+    Epoch 60/100 Loss: 0.49214
+    Epoch 80/100 Loss: 0.48491
+    Epoch 100/100 Loss: 0.48112
+OneHot SMOTE counts before={0: 63232, 1: 8084}, after={0: 63232, 1: 63232}
+    Epoch 20/100 Loss: 0.51700
+    Epoch 40/100 Loss: 0.44280
+    Epoch 60/100 Loss: 0.40978
+    Epoch 80/100 Loss: 0.38199
+    Epoch 100/100 Loss: 0.36576
+Fold 2 completed in 12.37 minutes.
+
+========================================================================
+FOLD 3/10
+========================================================================
+Train: 71326 Validation: 7983 Positive train: 8055 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63271, 1: 8055}, after={0: 63271, 1: 63271}
+    Epoch 20/100 Loss: 0.55024
+    Epoch 40/100 Loss: 0.50766
+    Epoch 60/100 Loss: 0.49525
+    Epoch 80/100 Loss: 0.48840
+    Epoch 100/100 Loss: 0.48420
+OneHot SMOTE counts before={0: 63271, 1: 8055}, after={0: 63271, 1: 63271}
+    Epoch 20/100 Loss: 0.50958
+    Epoch 40/100 Loss: 0.43942
+    Epoch 60/100 Loss: 0.40738
+    Epoch 80/100 Loss: 0.38372
+    Epoch 100/100 Loss: 0.36097
+Fold 3 completed in 12.70 minutes.
+
+========================================================================
+FOLD 4/10
+========================================================================
+Train: 71430 Validation: 7879 Positive train: 8107 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63323, 1: 8107}, after={0: 63323, 1: 63323}
+    Epoch 20/100 Loss: 0.54930
+    Epoch 40/100 Loss: 0.50258
+    Epoch 60/100 Loss: 0.49001
+    Epoch 80/100 Loss: 0.48488
+    Epoch 100/100 Loss: 0.48257
+OneHot SMOTE counts before={0: 63323, 1: 8107}, after={0: 63323, 1: 63323}
+    Epoch 20/100 Loss: 0.50139
+    Epoch 40/100 Loss: 0.44280
+    Epoch 60/100 Loss: 0.40418
+    Epoch 80/100 Loss: 0.37494
+    Epoch 100/100 Loss: 0.35331
+Fold 4 completed in 12.61 minutes.
+
+========================================================================
+FOLD 5/10
+========================================================================
+Train: 71409 Validation: 7900 Positive train: 8138 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63271, 1: 8138}, after={0: 63271, 1: 63271}
+    Epoch 20/100 Loss: 0.55061
+    Epoch 40/100 Loss: 0.50765
+    Epoch 60/100 Loss: 0.49649
+    Epoch 80/100 Loss: 0.49080
+    Epoch 100/100 Loss: 0.48739
+OneHot SMOTE counts before={0: 63271, 1: 8138}, after={0: 63271, 1: 63271}
+    Epoch 20/100 Loss: 0.52881
+    Epoch 40/100 Loss: 0.46976
+    Epoch 60/100 Loss: 0.42071
+    Epoch 80/100 Loss: 0.38777
+    Epoch 100/100 Loss: 0.36211
+Fold 5 completed in 12.79 minutes.
+
+========================================================================
+FOLD 6/10
+========================================================================
+Train: 71389 Validation: 7920 Positive train: 8125 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63264, 1: 8125}, after={0: 63264, 1: 63264}
+    Epoch 20/100 Loss: 0.54497
+    Epoch 40/100 Loss: 0.50327
+    Epoch 60/100 Loss: 0.49205
+    Epoch 80/100 Loss: 0.48577
+    Epoch 100/100 Loss: 0.48213
+OneHot SMOTE counts before={0: 63264, 1: 8125}, after={0: 63264, 1: 63264}
+    Epoch 20/100 Loss: 0.51379
+    Epoch 40/100 Loss: 0.45852
+    Epoch 60/100 Loss: 0.42208
+    Epoch 80/100 Loss: 0.38935
+    Epoch 100/100 Loss: 0.36451
+Fold 6 completed in 12.36 minutes.
+
+========================================================================
+FOLD 7/10
+========================================================================
+Train: 71397 Validation: 7912 Positive train: 8087 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63310, 1: 8087}, after={0: 63310, 1: 63310}
+    Epoch 20/100 Loss: 0.55162
+    Epoch 40/100 Loss: 0.50762
+    Epoch 60/100 Loss: 0.49476
+    Epoch 80/100 Loss: 0.48829
+    Epoch 100/100 Loss: 0.48465
+OneHot SMOTE counts before={0: 63310, 1: 8087}, after={0: 63310, 1: 63310}
+    Epoch 20/100 Loss: 0.51969
+    Epoch 40/100 Loss: 0.46709
+    Epoch 60/100 Loss: 0.42420
+    Epoch 80/100 Loss: 0.39534
+    Epoch 100/100 Loss: 0.37105
+Fold 7 completed in 13.44 minutes.
+
+========================================================================
+FOLD 8/10
+========================================================================
+Train: 71269 Validation: 8040 Positive train: 8065 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63204, 1: 8065}, after={0: 63204, 1: 63204}
+    Epoch 20/100 Loss: 0.54873
+    Epoch 40/100 Loss: 0.51250
+    Epoch 60/100 Loss: 0.49463
+    Epoch 80/100 Loss: 0.48652
+    Epoch 100/100 Loss: 0.48357
+OneHot SMOTE counts before={0: 63204, 1: 8065}, after={0: 63204, 1: 63204}
+    Epoch 20/100 Loss: 0.51357
+    Epoch 40/100 Loss: 0.45773
+    Epoch 60/100 Loss: 0.41992
+    Epoch 80/100 Loss: 0.38862
+    Epoch 100/100 Loss: 0.36313
+Fold 8 completed in 12.50 minutes.
+
+========================================================================
+FOLD 9/10
+========================================================================
+Train: 71352 Validation: 7957 Positive train: 8069 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63283, 1: 8069}, after={0: 63283, 1: 63283}
+    Epoch 20/100 Loss: 0.54689
+    Epoch 40/100 Loss: 0.50501
+    Epoch 60/100 Loss: 0.49232
+    Epoch 80/100 Loss: 0.48431
+    Epoch 100/100 Loss: 0.48108
+OneHot SMOTE counts before={0: 63283, 1: 8069}, after={0: 63283, 1: 63283}
+    Epoch 20/100 Loss: 0.50077
+    Epoch 40/100 Loss: 0.43172
+    Epoch 60/100 Loss: 0.39586
+    Epoch 80/100 Loss: 0.37064
+    Epoch 100/100 Loss: 0.34767
+Fold 9 completed in 12.53 minutes.
+
+========================================================================
+FOLD 10/10
+========================================================================
+Train: 71408 Validation: 7901 Positive train: 8146 Patient overlap: 0
+Ordinal SMOTE counts before={0: 63262, 1: 8146}, after={0: 63262, 1: 63262}
+    Epoch 20/100 Loss: 0.55024
+    Epoch 40/100 Loss: 0.50473
+    Epoch 60/100 Loss: 0.49272
+    Epoch 80/100 Loss: 0.48591
+    Epoch 100/100 Loss: 0.48249
+OneHot SMOTE counts before={0: 63262, 1: 8146}, after={0: 63262, 1: 63262}
+    Epoch 20/100 Loss: 0.51284
+    Epoch 40/100 Loss: 0.46557
+    Epoch 60/100 Loss: 0.42870
+    Epoch 80/100 Loss: 0.39735
+    Epoch 100/100 Loss: 0.37390
+Fold 10 completed in 12.68 minutes.
+
+EXPERIMENT 18 COMPLETED
+                     Accuracy  Precision  ...  Brier_Score  Training_Time_sec
+Model                                     ...                                
+ANN                    0.7466     0.1769  ...       0.1708           133.0838
+Hybrid CNN-LSTM        0.8104     0.1822  ...       0.1423           584.1266
+Logistic Regression    0.6499     0.1690  ...       0.2324             2.4936
+Random Forest          0.8843     0.3218  ...       0.1020            33.4818
+XGBoost                0.8862     0.4482  ...       0.1004             3.4822
+
+[5 rows x 8 columns]
+
+Summary:
+                 Model  ...  Training_Time_sec_std
+0                  ANN  ...                 5.2363
+1      Hybrid CNN-LSTM  ...                21.9573
+2  Logistic Regression  ...                 1.3985
+3        Random Forest  ...                 1.5221
+4              XGBoost  ...                 0.2935
+
+[5 rows x 17 columns]
+
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/18_smote_metrics_by_fold.csv /mmfs1/scratch/geumbi.lee/diabetes_xai/results/18_smote_metrics_summary.csv /mmfs1/scratch/geumbi.lee/diabetes_xai/results/18_smote_oof_predictions.csv /mmfs1/scratch/geumbi.lee/diabetes_xai/results/18_smote_sampling_audit.csv /mmfs1/scratch/geumbi.lee/diabetes_xai/results/18_smote_config.json /mmfs1/scratch/geumbi.lee/diabetes_xai/results/models_smote
+Independent test data was not used. Validation folds were not oversampled.
+Caution: ordinary SMOTE can generate fractional encoded categorical values.
+========================================
+JOB END
+Exit status: 0
+Fri Dec 11 02:38:24 CST 2026
+========================================

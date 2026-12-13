@@ -1,0 +1,43 @@
+======================================================================
+EXPERIMENT 25: SHAP DEPENDENCE ANALYSIS
+======================================================================
+
+Loaded datasets
+Independent test shape: (20031, 51)
+Grouped SHAP shape: (20031, 20)
+
+Row alignment verified.
+Analysis records: 20,031
+
+Generating numeric dependence plots...
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_number_inpatient.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_number_diagnoses.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_time_in_hospital.png
+
+Generating categorical dependence plots...
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_discharge_disposition_id.png
+
+Feature-level summary
+                 Feature  Mean_SHAP  Mean_Abs_SHAP  Median_SHAP  Positive_SHAP_Rate  Negative_SHAP_Rate
+        number_inpatient   -0.04737        0.31877     -0.24168             0.34232             0.65768
+discharge_disposition_id   -0.03297        0.20707     -0.15013             0.38321             0.61679
+        number_diagnoses    0.00011        0.05667      0.01900             0.63017             0.36983
+        time_in_hospital   -0.00030        0.04983     -0.00269             0.48355             0.51645
+
+======================================================================
+EXPERIMENT 25 COMPLETED.
+======================================================================
+
+Output directory:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence
+
+Figures:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_discharge_disposition_id.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_number_diagnoses.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_number_inpatient.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/figures/25_dependence_time_in_hospital.png
+
+CSV files:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/25_shap_dependence_data.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/25_discharge_disposition_shap_summary.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/25_shap_dependence/25_shap_dependence_summary.csv

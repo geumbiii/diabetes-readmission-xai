@@ -1,0 +1,68 @@
+===== JOB START =====
+Tue Dec  1 01:00:27 CST 2026
+gpu0001
+======================================================================
+FEATURE SELECTION AND TYPE AUDIT
+======================================================================
+Development records: 79,309
+Independent test records: 20,031
+
+Feature definition validation: PASSED
+Total predictors: 18
+Categorical predictors: 10
+Numerical predictors: 8
+
+Leakage checks: PASSED
+Target excluded from predictors: target_30d
+Patient grouping column: patient_nbr
+Encounter identifier excluded: encounter_id
+
+Feature manifest
+                 Feature Feature_Type  Use_As_Predictor
+discharge_disposition_id  Categorical              True
+       admission_type_id  Categorical              True
+     admission_source_id  Categorical              True
+        number_inpatient    Numerical              True
+       number_outpatient    Numerical              True
+        number_emergency    Numerical              True
+           max_glu_serum  Categorical              True
+               A1Cresult  Categorical              True
+      num_lab_procedures    Numerical              True
+          num_procedures    Numerical              True
+         num_medications    Numerical              True
+        number_diagnoses    Numerical              True
+                     age  Categorical              True
+                  gender  Categorical              True
+        time_in_hospital    Numerical              True
+                 insulin  Categorical              True
+             diabetesMed  Categorical              True
+                  change  Categorical              True
+
+Feature missingness and data type audit
+                 Feature Feature_Type Stored_Data_Type  Development_Missing  Development_Missing_Rate_Pct  Test_Missing  Test_Missing_Rate_Pct
+discharge_disposition_id  Categorical            int64                    0                          0.00             0                   0.00
+       admission_type_id  Categorical            int64                    0                          0.00             0                   0.00
+     admission_source_id  Categorical            int64                    0                          0.00             0                   0.00
+        number_inpatient    Numerical            int64                    0                          0.00             0                   0.00
+       number_outpatient    Numerical            int64                    0                          0.00             0                   0.00
+        number_emergency    Numerical            int64                    0                          0.00             0                   0.00
+           max_glu_serum  Categorical           object                75211                         94.83         18977                  94.74
+               A1Cresult  Categorical           object                65816                         82.99         16690                  83.32
+      num_lab_procedures    Numerical            int64                    0                          0.00             0                   0.00
+          num_procedures    Numerical            int64                    0                          0.00             0                   0.00
+         num_medications    Numerical            int64                    0                          0.00             0                   0.00
+        number_diagnoses    Numerical            int64                    0                          0.00             0                   0.00
+                     age  Categorical           object                    0                          0.00             0                   0.00
+                  gender  Categorical           object                    0                          0.00             0                   0.00
+        time_in_hospital    Numerical            int64                    0                          0.00             0                   0.00
+                 insulin  Categorical           object                    0                          0.00             0                   0.00
+             diabetesMed  Categorical           object                    0                          0.00             0                   0.00
+                  change  Categorical           object                    0                          0.00             0                   0.00
+
+Saved files
+Feature manifest: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/08_feature_manifest.csv
+Feature audit: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/08_feature_audit.csv
+
+Feature audit completed successfully.
+===== JOB END =====
+Tue Dec  1 01:00:28 CST 2026

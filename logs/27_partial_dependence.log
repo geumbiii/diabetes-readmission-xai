@@ -1,0 +1,219 @@
+==========================================
+Experiment 27: Partial Dependence Analysis
+Start time: Sat Dec 12 19:32:54 CST 2026
+==========================================
+===========================================================================
+EXPERIMENT 27: PARTIAL DEPENDENCE ANALYSIS
+===========================================================================
+
+Loaded datasets
+Development shape: (79309, 51)
+Independent test shape: (20031, 51)
+
+===========================================================================
+VALIDATING EXPERIMENT 21 PREDICTIONS
+===========================================================================
+
+===========================================================================
+LOADING 10 XGBOOST FOLD MODELS
+===========================================================================
+Fold 1: 81 model input features loaded.
+Fold 2: 81 model input features loaded.
+Fold 3: 81 model input features loaded.
+Fold 4: 80 model input features loaded.
+Fold 5: 80 model input features loaded.
+Fold 6: 81 model input features loaded.
+Fold 7: 81 model input features loaded.
+Fold 8: 81 model input features loaded.
+Fold 9: 79 model input features loaded.
+Fold 10: 81 model input features loaded.
+
+Reproducing independent test predictions...
+Fold 1: mean probability = 0.11356787
+Fold 2: mean probability = 0.11197929
+Fold 3: mean probability = 0.11200252
+Fold 4: mean probability = 0.11198481
+Fold 5: mean probability = 0.11209890
+Fold 6: mean probability = 0.11381316
+Fold 7: mean probability = 0.11007415
+Fold 8: mean probability = 0.11000808
+Fold 9: mean probability = 0.10969789
+Fold 10: mean probability = 0.11171275
+
+Prediction validation
+Maximum absolute difference: 9.71445146547012e-17
+Mean absolute difference: 4.128505041758352e-17
+PASS: Predictions match Experiment 21 within atol=1e-5, rtol=0.
+
+===========================================================================
+PREPARING PDP REFERENCE SAMPLE
+===========================================================================
+PDP reference records: 5000
+Reference source: development_data.csv
+Independent test used for PDP averaging: False
+
+===========================================================================
+CALCULATING NUMERIC PDP
+===========================================================================
+
+Feature: number_inpatient
+  number_inpatient=0.0: PDP=0.089536
+  number_inpatient=1.0: PDP=0.119346
+  number_inpatient=2.0: PDP=0.163961
+  number_inpatient=3.0: PDP=0.190636
+  number_inpatient=4.0: PDP=0.223490
+  number_inpatient=5.0: PDP=0.285426
+  number_inpatient=6.0: PDP=0.288803
+  number_inpatient=7.0: PDP=0.299017
+  number_inpatient=8.0: PDP=0.347104
+  number_inpatient=9.0: PDP=0.355334
+  number_inpatient=10.0: PDP=0.405421
+  number_inpatient=11.0: PDP=0.492976
+  number_inpatient=12.0: PDP=0.496475
+  number_inpatient=13.0: PDP=0.496850
+
+Feature: number_diagnoses
+  number_diagnoses=1.0: PDP=0.099496
+  number_diagnoses=2.0: PDP=0.098078
+  number_diagnoses=3.0: PDP=0.099930
+  number_diagnoses=4.0: PDP=0.104285
+  number_diagnoses=5.0: PDP=0.107016
+  number_diagnoses=6.0: PDP=0.108372
+  number_diagnoses=7.0: PDP=0.110990
+  number_diagnoses=8.0: PDP=0.112628
+  number_diagnoses=9.0: PDP=0.114785
+  number_diagnoses=11.0: PDP=0.116494
+  number_diagnoses=12.0: PDP=0.116494
+  number_diagnoses=15.0: PDP=0.116494
+  number_diagnoses=16.0: PDP=0.116494
+
+Feature: time_in_hospital
+  time_in_hospital=1.0: PDP=0.103379
+  time_in_hospital=2.0: PDP=0.107284
+  time_in_hospital=3.0: PDP=0.108900
+  time_in_hospital=4.0: PDP=0.111675
+  time_in_hospital=5.0: PDP=0.114124
+  time_in_hospital=6.0: PDP=0.115875
+  time_in_hospital=7.0: PDP=0.117638
+  time_in_hospital=8.0: PDP=0.119856
+  time_in_hospital=9.0: PDP=0.119095
+  time_in_hospital=10.0: PDP=0.117432
+  time_in_hospital=11.0: PDP=0.104044
+  time_in_hospital=12.0: PDP=0.103402
+  time_in_hospital=13.0: PDP=0.103112
+  time_in_hospital=14.0: PDP=0.103177
+
+===========================================================================
+CALCULATING CATEGORICAL PDP
+===========================================================================
+
+Feature: discharge_disposition_id
+  discharge_disposition_id=1: count=48162, PDP=0.096741
+  discharge_disposition_id=3: count=11111, PDP=0.137119
+  discharge_disposition_id=6: count=10264, PDP=0.116793
+  discharge_disposition_id=18: count=2955, PDP=0.126760
+  discharge_disposition_id=2: count=1697, PDP=0.145110
+  discharge_disposition_id=22: count=1574, PDP=0.215664
+  discharge_disposition_id=5: count=961, PDP=0.198944
+  discharge_disposition_id=25: count=784, PDP=0.113949
+  discharge_disposition_id=4: count=652, PDP=0.126691
+  discharge_disposition_id=7: count=508, PDP=0.128201
+  discharge_disposition_id=23: count=308, PDP=0.104039
+  discharge_disposition_id=28: count=122, PDP=0.342241
+  discharge_disposition_id=8: count=81, PDP=0.126197
+  discharge_disposition_id=15: count=46, PDP=0.225913
+  discharge_disposition_id=24: count=37, PDP=0.126344
+
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/27_pdp_values.csv
+
+Generating numeric PDP figures...
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_number_inpatient.png
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_number_diagnoses.png
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_time_in_hospital.png
+
+Generating categorical PDP figures...
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_discharge_disposition_id.png
+
+===========================================================================
+EXPERIMENT 27 SUMMARY
+===========================================================================
+Model: Baseline XGBoost 10-Fold Ensemble
+PDP reference records: 5000
+Independent test records: 20031
+Prediction validation: PASS
+Maximum prediction difference: 9.71445146547012e-17
+
+PDP values
+                 Feature  Feature_Value Category_Label  Mean_Predicted_Probability
+        number_inpatient            0.0                                   0.089536
+        number_inpatient            1.0                                   0.119346
+        number_inpatient            2.0                                   0.163961
+        number_inpatient            3.0                                   0.190636
+        number_inpatient            4.0                                   0.223490
+        number_inpatient            5.0                                   0.285426
+        number_inpatient            6.0                                   0.288803
+        number_inpatient            7.0                                   0.299017
+        number_inpatient            8.0                                   0.347104
+        number_inpatient            9.0                                   0.355334
+        number_inpatient           10.0                                   0.405421
+        number_inpatient           11.0                                   0.492976
+        number_inpatient           12.0                                   0.496475
+        number_inpatient           13.0                                   0.496850
+        number_diagnoses            1.0                                   0.099496
+        number_diagnoses            2.0                                   0.098078
+        number_diagnoses            3.0                                   0.099930
+        number_diagnoses            4.0                                   0.104285
+        number_diagnoses            5.0                                   0.107016
+        number_diagnoses            6.0                                   0.108372
+        number_diagnoses            7.0                                   0.110990
+        number_diagnoses            8.0                                   0.112628
+        number_diagnoses            9.0                                   0.114785
+        number_diagnoses           11.0                                   0.116494
+        number_diagnoses           12.0                                   0.116494
+        number_diagnoses           15.0                                   0.116494
+        number_diagnoses           16.0                                   0.116494
+        time_in_hospital            1.0                                   0.103379
+        time_in_hospital            2.0                                   0.107284
+        time_in_hospital            3.0                                   0.108900
+        time_in_hospital            4.0                                   0.111675
+        time_in_hospital            5.0                                   0.114124
+        time_in_hospital            6.0                                   0.115875
+        time_in_hospital            7.0                                   0.117638
+        time_in_hospital            8.0                                   0.119856
+        time_in_hospital            9.0                                   0.119095
+        time_in_hospital           10.0                                   0.117432
+        time_in_hospital           11.0                                   0.104044
+        time_in_hospital           12.0                                   0.103402
+        time_in_hospital           13.0                                   0.103112
+        time_in_hospital           14.0                                   0.103177
+discharge_disposition_id            1.0              1                    0.096741
+discharge_disposition_id            3.0              3                    0.137119
+discharge_disposition_id            6.0              6                    0.116793
+discharge_disposition_id           18.0             18                    0.126760
+discharge_disposition_id            2.0              2                    0.145110
+discharge_disposition_id           22.0             22                    0.215664
+discharge_disposition_id            5.0              5                    0.198944
+discharge_disposition_id           25.0             25                    0.113949
+discharge_disposition_id            4.0              4                    0.126691
+discharge_disposition_id            7.0              7                    0.128201
+discharge_disposition_id           23.0             23                    0.104039
+discharge_disposition_id           28.0             28                    0.342241
+discharge_disposition_id            8.0              8                    0.126197
+discharge_disposition_id           15.0             15                    0.225913
+discharge_disposition_id           24.0             24                    0.126344
+
+Generated files
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/27_pdp_values.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/27_pdp_config.json
+
+Figures
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_discharge_disposition_id.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_number_diagnoses.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_number_inpatient.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/27_partial_dependence/figures/27_pdp_time_in_hospital.png
+
+EXPERIMENT 27 COMPLETED.
+==========================================
+End time: Sat Dec 12 19:33:16 CST 2026
+Exit status: 0
+==========================================

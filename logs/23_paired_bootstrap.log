@@ -1,0 +1,82 @@
+======================================================================
+EXPERIMENT 23: PAIRED BOOTSTRAP COMPARISON
+======================================================================
+Model groups: 15
+Common test encounters: 20031
+Unique test patients: 13951
+
+Development-selected thresholds loaded.
+
+Reference model:
+('Baseline', 'XGBoost')
+{'ROC_AUC': 0.660466498521892, 'PR_AUC': 0.22045019678184152, 'F1': 0.2824074074074074}
+
+Starting paired bootstrap...
+Completed 100/1000
+Completed 200/1000
+Completed 300/1000
+Completed 400/1000
+Completed 500/1000
+Completed 600/1000
+Completed 700/1000
+Completed 800/1000
+Completed 900/1000
+Completed 1000/1000
+Valid bootstrap replicates: 1000
+
+======================================================================
+EXPERIMENT 23 COMPLETED
+======================================================================
+
+Results:
+Comparison_Method    Comparison_Model  Metric  Difference_Reference_Minus_Comparison  CI_Lower  CI_Upper  Bootstrap_p_value_approx  CI_Excludes_Zero
+         Baseline Logistic Regression ROC_AUC                                0.02633   0.01947   0.03367                     0.002              True
+         Baseline Logistic Regression  PR_AUC                                0.02114   0.01240   0.02945                     0.002              True
+         Baseline Logistic Regression      F1                                0.02842   0.01702   0.03849                     0.002              True
+         Baseline       Random Forest ROC_AUC                                0.02115   0.01321   0.02806                     0.002              True
+         Baseline       Random Forest  PR_AUC                                0.01813   0.01171   0.02418                     0.002              True
+         Baseline       Random Forest      F1                                0.03800   0.02585   0.04916                     0.002              True
+         Baseline                 ANN ROC_AUC                                0.02295   0.01637   0.02984                     0.002              True
+         Baseline                 ANN  PR_AUC                                0.01738   0.00993   0.02459                     0.002              True
+         Baseline                 ANN      F1                                0.02243   0.01268   0.03268                     0.002              True
+         Baseline     Hybrid CNN-LSTM ROC_AUC                                0.02431   0.01721   0.03100                     0.002              True
+         Baseline     Hybrid CNN-LSTM  PR_AUC                                0.03171   0.02268   0.04082                     0.002              True
+         Baseline     Hybrid CNN-LSTM      F1                                0.03115   0.02041   0.04092                     0.002              True
+     Class Weight Logistic Regression ROC_AUC                                0.02525   0.01850   0.03226                     0.002              True
+     Class Weight Logistic Regression  PR_AUC                                0.02159   0.01314   0.02952                     0.002              True
+     Class Weight Logistic Regression      F1                                0.02719   0.01675   0.03659                     0.002              True
+     Class Weight       Random Forest ROC_AUC                                0.02961   0.02108   0.03738                     0.002              True
+     Class Weight       Random Forest  PR_AUC                                0.02815   0.02056   0.03523                     0.002              True
+     Class Weight       Random Forest      F1                                0.02459   0.01462   0.03381                     0.002              True
+     Class Weight                 ANN ROC_AUC                                0.02720   0.02015   0.03484                     0.002              True
+     Class Weight                 ANN  PR_AUC                                0.01998   0.01285   0.02710                     0.002              True
+     Class Weight                 ANN      F1                                0.03319   0.02053   0.04687                     0.002              True
+     Class Weight             XGBoost ROC_AUC                                0.01611   0.01078   0.02171                     0.002              True
+     Class Weight             XGBoost  PR_AUC                                0.01322   0.00795   0.01877                     0.002              True
+     Class Weight             XGBoost      F1                                0.01300   0.00562   0.02038                     0.002              True
+     Class Weight     Hybrid CNN-LSTM ROC_AUC                                0.02626   0.01849   0.03397                     0.002              True
+     Class Weight     Hybrid CNN-LSTM  PR_AUC                                0.02901   0.01962   0.03775                     0.002              True
+     Class Weight     Hybrid CNN-LSTM      F1                                0.02815   0.01739   0.03890                     0.002              True
+            SMOTE Logistic Regression ROC_AUC                                0.03391   0.02611   0.04185                     0.002              True
+            SMOTE Logistic Regression  PR_AUC                                0.02593   0.01691   0.03383                     0.002              True
+            SMOTE Logistic Regression      F1                                0.03260   0.02183   0.04406                     0.002              True
+            SMOTE       Random Forest ROC_AUC                                0.03120   0.02247   0.03901                     0.002              True
+            SMOTE       Random Forest  PR_AUC                                0.03470   0.02622   0.04223                     0.002              True
+            SMOTE       Random Forest      F1                                0.03245   0.02066   0.04277                     0.002              True
+            SMOTE                 ANN ROC_AUC                                0.04596   0.03748   0.05471                     0.002              True
+            SMOTE                 ANN  PR_AUC                                0.04552   0.03574   0.05560                     0.002              True
+            SMOTE                 ANN      F1                                0.23963   0.21575   0.26003                     0.002              True
+            SMOTE             XGBoost ROC_AUC                                0.01257   0.00773   0.01729                     0.002              True
+            SMOTE             XGBoost  PR_AUC                                0.01216   0.00645   0.01822                     0.002              True
+            SMOTE             XGBoost      F1                                0.01619   0.00705   0.02665                     0.002              True
+            SMOTE     Hybrid CNN-LSTM ROC_AUC                                0.07785   0.06612   0.08892                     0.002              True
+            SMOTE     Hybrid CNN-LSTM  PR_AUC                                0.06703   0.05193   0.08098                     0.002              True
+            SMOTE     Hybrid CNN-LSTM      F1                                0.07838   0.06364   0.09291                     0.002              True
+
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/23_paired_bootstrap_comparison.csv
+
+Positive difference means Baseline XGBoost has the higher metric.
+
+A 95% confidence interval excluding zero indicates evidence of a difference at the approximate 5% level.
+
+P-values are bootstrap sign-based approximations and are not adjusted for multiple comparisons.

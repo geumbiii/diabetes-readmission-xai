@@ -1,0 +1,197 @@
+===== JOB START =====
+Tue Dec  1 14:25:47 CST 2026
+gpu0001
+======================================================================
+PATIENT-LEVEL 10-FOLD PREPROCESSING
+======================================================================
+Development records: 79,309
+Fold assignment records: 79,309
+Unique patients: 56,036
+Number of folds: 10
+
+======================================================================
+FOLD 1
+======================================================================
+Training records: 71,485
+Validation records: 7,824
+Training patients: 50,450
+Validation patients: 5,586
+Training positive rate: 0.1130
+Validation positive rate: 0.1171
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+FOLD 2
+======================================================================
+Training records: 71,316
+Validation records: 7,993
+Training patients: 50,387
+Validation patients: 5,649
+Training positive rate: 0.1134
+Validation positive rate: 0.1140
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+FOLD 3
+======================================================================
+Training records: 71,326
+Validation records: 7,983
+Training patients: 50,439
+Validation patients: 5,597
+Training positive rate: 0.1129
+Validation positive rate: 0.1178
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+FOLD 4
+======================================================================
+Training records: 71,430
+Validation records: 7,879
+Training patients: 50,423
+Validation patients: 5,613
+Training positive rate: 0.1135
+Validation positive rate: 0.1127
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 1
+
+======================================================================
+FOLD 5
+======================================================================
+Training records: 71,409
+Validation records: 7,900
+Training patients: 50,390
+Validation patients: 5,646
+Training positive rate: 0.1140
+Validation positive rate: 0.1085
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 1
+
+======================================================================
+FOLD 6
+======================================================================
+Training records: 71,389
+Validation records: 7,920
+Training patients: 50,466
+Validation patients: 5,570
+Training positive rate: 0.1138
+Validation positive rate: 0.1098
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+FOLD 7
+======================================================================
+Training records: 71,397
+Validation records: 7,912
+Training patients: 50,468
+Validation patients: 5,568
+Training positive rate: 0.1133
+Validation positive rate: 0.1148
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+FOLD 8
+======================================================================
+Training records: 71,269
+Validation records: 8,040
+Training patients: 50,413
+Validation patients: 5,623
+Training positive rate: 0.1132
+Validation positive rate: 0.1157
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+FOLD 9
+======================================================================
+Training records: 71,352
+Validation records: 7,957
+Training patients: 50,429
+Validation patients: 5,607
+Training positive rate: 0.1131
+Validation positive rate: 0.1164
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 2
+
+======================================================================
+FOLD 10
+======================================================================
+Training records: 71,408
+Validation records: 7,901
+Training patients: 50,459
+Validation patients: 5,577
+Training positive rate: 0.1141
+Validation positive rate: 0.1075
+Patient overlap: 0
+Processed feature count: 18
+Training missing values: 0
+Validation missing values: 0
+Unseen validation categories: 0
+
+======================================================================
+10-FOLD PREPROCESSING SUMMARY
+======================================================================
+ Fold  Train_Records  Validation_Records  Train_Patients  Validation_Patients  Train_Positive  Train_Negative  Validation_Positive  Validation_Negative  Train_Positive_Rate  Validation_Positive_Rate  Patient_Overlap  Feature_Count  Train_Missing_After  Validation_Missing_After  Train_Infinite_After  Validation_Infinite_After  Unseen_Validation_Categories
+    1          71485                7824           50450                 5586            8079           63406                  916                 6908             0.113017                  0.117076                0             18                    0                         0                     0                          0                             0
+    2          71316                7993           50387                 5649            8084           63232                  911                 7082             0.113355                  0.113975                0             18                    0                         0                     0                          0                             0
+    3          71326                7983           50439                 5597            8055           63271                  940                 7043             0.112932                  0.117750                0             18                    0                         0                     0                          0                             0
+    4          71430                7879           50423                 5613            8107           63323                  888                 6991             0.113496                  0.112705                0             18                    0                         0                     0                          0                             1
+    5          71409                7900           50390                 5646            8138           63271                  857                 7043             0.113963                  0.108481                0             18                    0                         0                     0                          0                             1
+    6          71389                7920           50466                 5570            8125           63264                  870                 7050             0.113813                  0.109848                0             18                    0                         0                     0                          0                             0
+    7          71397                7912           50468                 5568            8087           63310                  908                 7004             0.113268                  0.114762                0             18                    0                         0                     0                          0                             0
+    8          71269                8040           50413                 5623            8065           63204                  930                 7110             0.113163                  0.115672                0             18                    0                         0                     0                          0                             0
+    9          71352                7957           50429                 5607            8069           63283                  926                 7031             0.113087                  0.116376                0             18                    0                         0                     0                          0                             2
+   10          71408                7901           50459                 5577            8146           63262                  849                 7052             0.114077                  0.107455                0             18                    0                         0                     0                          0                             0
+
+OVERALL SUMMARY
+                                      Metric  Value
+                             Number of folds     10
+                   Total development records  79309
+                 Unique development patients  56036
+            Total training-validation checks     10
+                       Total patient overlap      0
+  Total training missing after preprocessing      0
+Total validation missing after preprocessing      0
+              Total training infinite values      0
+            Total validation infinite values      0
+          Total unseen validation categories      4
+                          Number of features     18
+
+Saved:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/10_preprocessing_audit.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/10_preprocessing_summary.csv
+
+All 10-fold preprocessing checks passed.
+===== JOB END =====
+Tue Dec  1 14:25:53 CST 2026

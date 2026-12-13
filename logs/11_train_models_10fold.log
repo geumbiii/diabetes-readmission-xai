@@ -1,0 +1,343 @@
+========================================
+JOB START
+Tue Dec  1 14:45:56 CST 2026
+gpu0002
+========================================
+===========================================================================
+MODEL TRAINING: PATIENT-LEVEL 10-FOLD CROSS-VALIDATION
+===========================================================================
+Device: cpu
+PyTorch: 2.3.0
+
+Development records: 79,309
+Unique patients: 56,036
+Positive records: 8,995
+Positive rate: 0.1134
+
+===========================================================================
+FOLD 1/10
+===========================================================================
+Training records: 71,485
+Validation records: 7,824
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33832
+    Epoch 40/100 Loss: 0.33456
+    Epoch 60/100 Loss: 0.33320
+    Epoch 80/100 Loss: 0.33216
+    Epoch 100/100 Loss: 0.33061
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33701
+    Epoch 40/100 Loss: 0.33424
+    Epoch 60/100 Loss: 0.33068
+    Epoch 80/100 Loss: 0.32627
+    Epoch 100/100 Loss: 0.32021
+
+Fold 1 completed in 7.28 minutes.
+
+===========================================================================
+FOLD 2/10
+===========================================================================
+Training records: 71,316
+Validation records: 7,993
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33852
+    Epoch 40/100 Loss: 0.33603
+    Epoch 60/100 Loss: 0.33404
+    Epoch 80/100 Loss: 0.33229
+    Epoch 100/100 Loss: 0.33109
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33687
+    Epoch 40/100 Loss: 0.33429
+    Epoch 60/100 Loss: 0.33171
+    Epoch 80/100 Loss: 0.32887
+    Epoch 100/100 Loss: 0.32340
+
+Fold 2 completed in 6.36 minutes.
+
+===========================================================================
+FOLD 3/10
+===========================================================================
+Training records: 71,326
+Validation records: 7,983
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33923
+    Epoch 40/100 Loss: 0.33514
+    Epoch 60/100 Loss: 0.33232
+    Epoch 80/100 Loss: 0.33138
+    Epoch 100/100 Loss: 0.32965
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33688
+    Epoch 40/100 Loss: 0.33478
+    Epoch 60/100 Loss: 0.33227
+    Epoch 80/100 Loss: 0.32915
+    Epoch 100/100 Loss: 0.32459
+
+Fold 3 completed in 7.08 minutes.
+
+===========================================================================
+FOLD 4/10
+===========================================================================
+Training records: 71,430
+Validation records: 7,879
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33991
+    Epoch 40/100 Loss: 0.33641
+    Epoch 60/100 Loss: 0.33410
+    Epoch 80/100 Loss: 0.33244
+    Epoch 100/100 Loss: 0.33161
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33722
+    Epoch 40/100 Loss: 0.33434
+    Epoch 60/100 Loss: 0.33132
+    Epoch 80/100 Loss: 0.32651
+    Epoch 100/100 Loss: 0.31889
+
+Fold 4 completed in 6.28 minutes.
+
+===========================================================================
+FOLD 5/10
+===========================================================================
+Training records: 71,409
+Validation records: 7,900
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.34080
+    Epoch 40/100 Loss: 0.33663
+    Epoch 60/100 Loss: 0.33496
+    Epoch 80/100 Loss: 0.33371
+    Epoch 100/100 Loss: 0.33153
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33960
+    Epoch 40/100 Loss: 0.33641
+    Epoch 60/100 Loss: 0.33372
+    Epoch 80/100 Loss: 0.32899
+    Epoch 100/100 Loss: 0.32335
+
+Fold 5 completed in 6.29 minutes.
+
+===========================================================================
+FOLD 6/10
+===========================================================================
+Training records: 71,389
+Validation records: 7,920
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.34048
+    Epoch 40/100 Loss: 0.33762
+    Epoch 60/100 Loss: 0.33478
+    Epoch 80/100 Loss: 0.33385
+    Epoch 100/100 Loss: 0.33227
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33793
+    Epoch 40/100 Loss: 0.33568
+    Epoch 60/100 Loss: 0.33286
+    Epoch 80/100 Loss: 0.32911
+    Epoch 100/100 Loss: 0.32319
+
+Fold 6 completed in 6.30 minutes.
+
+===========================================================================
+FOLD 7/10
+===========================================================================
+Training records: 71,397
+Validation records: 7,912
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33974
+    Epoch 40/100 Loss: 0.33639
+    Epoch 60/100 Loss: 0.33377
+    Epoch 80/100 Loss: 0.33278
+    Epoch 100/100 Loss: 0.33082
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33733
+    Epoch 40/100 Loss: 0.33476
+    Epoch 60/100 Loss: 0.33173
+    Epoch 80/100 Loss: 0.32687
+    Epoch 100/100 Loss: 0.32106
+
+Fold 7 completed in 6.37 minutes.
+
+===========================================================================
+FOLD 8/10
+===========================================================================
+Training records: 71,269
+Validation records: 8,040
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33856
+    Epoch 40/100 Loss: 0.33506
+    Epoch 60/100 Loss: 0.33336
+    Epoch 80/100 Loss: 0.33144
+    Epoch 100/100 Loss: 0.33012
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33678
+    Epoch 40/100 Loss: 0.33479
+    Epoch 60/100 Loss: 0.33230
+    Epoch 80/100 Loss: 0.32898
+    Epoch 100/100 Loss: 0.32480
+
+Fold 8 completed in 6.30 minutes.
+
+===========================================================================
+FOLD 9/10
+===========================================================================
+Training records: 71,352
+Validation records: 7,957
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.33934
+    Epoch 40/100 Loss: 0.33601
+    Epoch 60/100 Loss: 0.33364
+    Epoch 80/100 Loss: 0.33262
+    Epoch 100/100 Loss: 0.33115
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33764
+    Epoch 40/100 Loss: 0.33470
+    Epoch 60/100 Loss: 0.33201
+    Epoch 80/100 Loss: 0.32876
+    Epoch 100/100 Loss: 0.32449
+
+Fold 9 completed in 6.34 minutes.
+
+===========================================================================
+FOLD 10/10
+===========================================================================
+Training records: 71,408
+Validation records: 7,901
+Patient overlap: 0
+
+Training Logistic Regression...
+
+Training Random Forest...
+
+Training ANN...
+    Epoch 20/100 Loss: 0.34021
+    Epoch 40/100 Loss: 0.33718
+    Epoch 60/100 Loss: 0.33538
+    Epoch 80/100 Loss: 0.33364
+    Epoch 100/100 Loss: 0.33192
+
+Training XGBoost...
+
+Training Hybrid CNN-LSTM...
+    Epoch 20/100 Loss: 0.33865
+    Epoch 40/100 Loss: 0.33584
+    Epoch 60/100 Loss: 0.33318
+    Epoch 80/100 Loss: 0.32956
+    Epoch 100/100 Loss: 0.32375
+
+Fold 10 completed in 6.33 minutes.
+
+===========================================================================
+11-FOLD MODEL TRAINING COMPLETED
+===========================================================================
+
+Fold-level metrics:
+                     Accuracy  Precision  ...  Brier_Score  Training_Time_sec
+Model                                     ...                                
+ANN                    0.8866     0.3212  ...       0.0970            72.8151
+Hybrid CNN-LSTM        0.8849     0.3621  ...       0.0988           300.1671
+Logistic Regression    0.8866     0.4757  ...       0.0974             1.1046
+Random Forest          0.8866     0.5222  ...       0.0985            13.6384
+XGBoost                0.8868     0.5349  ...       0.0959             0.9838
+
+[5 rows x 8 columns]
+
+Summary:
+                 Model  ...  Training_Time_sec_std
+0                  ANN  ...                 4.4435
+1      Hybrid CNN-LSTM  ...                18.8651
+2  Logistic Regression  ...                 0.0999
+3        Random Forest  ...                 0.0768
+4              XGBoost  ...                 0.0242
+
+[5 rows x 17 columns]
+
+Saved files:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/11_cv_metrics_by_fold.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/11_cv_metrics_summary.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/11_oof_predictions.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/models
+
+Independent test data was not used.
+========================================
+JOB END
+Exit status: 0
+Tue Dec  1 15:51:30 CST 2026
+========================================

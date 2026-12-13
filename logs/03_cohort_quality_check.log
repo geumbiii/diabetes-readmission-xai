@@ -1,0 +1,58 @@
+===== COHORT QUALITY CHECK START =====
+gpu0001
+============================================================
+COHORT QUALITY CHECK
+============================================================
+
+[1] Duplicate encounter records
+Duplicate encounter_id: 0
+Duplicate patient_nbr: 29353
+
+[2] Encounters per patient
+Patients with one encounter: 53649
+Patients with multiple encounters: 16341
+Maximum encounters per patient: 40
+
+Encounter frequency distribution:
+1     53649
+2     10218
+3      3233
+4      1354
+5       691
+6       338
+7       192
+8       112
+9        67
+10       41
+11       22
+12       18
+13       11
+14        5
+15        9
+16        4
+17        3
+18        7
+19        2
+20        6
+
+[3] Gender distribution
+gender
+Female             53454
+Male               45886
+Unknown/Invalid        3
+
+[4] Gender quality
+Missing gender: 0
+Unknown/invalid gender: 3
+
+[5] Diagnosis quality
+diag_1 missing values: 20
+diag_2 missing values: 356
+diag_3 missing values: 1419
+
+[6] Encounter ID uniqueness
+Total records: 99343
+Unique encounter IDs: 99343
+
+COHORT QUALITY CHECK COMPLETED
+===== COHORT QUALITY CHECK END =====

@@ -1,0 +1,386 @@
+===== INVALID VALUE AUDIT START =====
+gpu0001
+======================================================================
+INVALID VALUE AUDIT
+======================================================================
+Audit population: 99,340
+
+[1] Categorical value distributions
+
+--- race ---
+race
+Caucasian          74220
+AfricanAmerican    18772
+NaN                 2232
+Hispanic            2017
+Other               1471
+Asian                628
+
+--- gender ---
+gender
+Female    53454
+Male      45886
+
+--- age ---
+age
+[70-80)     25329
+[60-70)     22058
+[50-60)     17060
+[80-90)     16434
+[40-50)      9607
+[30-40)      3764
+[90-100)     2589
+[20-30)      1649
+[10-20)       690
+[0-10)        160
+
+--- admission_type_id ---
+admission_type_id
+1    52369
+3    18667
+2    18132
+6     5207
+5     4617
+8      320
+7       18
+4       10
+
+--- discharge_disposition_id ---
+discharge_disposition_id
+1     60232
+3     13954
+6     12902
+18     3691
+2      2128
+22     1992
+5      1184
+25      989
+4       815
+7       623
+23      412
+28      139
+8       108
+15       63
+24       48
+9        21
+17       14
+16       11
+10        6
+27        5
+12        3
+
+--- admission_source_id ---
+admission_source_id
+7     55848
+1     29167
+17     6570
+4      3118
+6      2239
+2      1081
+5       806
+3       185
+20      159
+9       125
+8        15
+22       12
+10        8
+14        2
+11        2
+25        2
+13        1
+
+--- max_glu_serum ---
+max_glu_serum
+None    94188
+Norm     2545
+>200     1419
+>300     1188
+
+--- A1Cresult ---
+A1Cresult
+None    82506
+>8       8137
+Norm     4922
+>7       3775
+
+--- insulin ---
+insulin
+No        46376
+Steady    30069
+Down      11908
+Up        10987
+
+--- change ---
+change
+No    53220
+Ch    46120
+
+--- diabetesMed ---
+diabetesMed
+Yes    76717
+No     22623
+
+--- diag_1 ---
+diag_1
+428       6663
+414       6549
+786       4015
+410       3448
+486       3383
+427       2720
+491       2240
+715       2147
+682       2029
+780       2004
+996       1937
+434       1930
+276       1839
+250.8     1655
+599       1564
+38        1497
+584       1450
+V57       1200
+250.6     1177
+820       1069
+493       1054
+577       1045
+435       1014
+562        985
+574        961
+518        947
+296        895
+560        861
+250.7      854
+250.13     849
+
+--- diag_2 ---
+diag_2
+276       6589
+428       6459
+250       6051
+427       4892
+401       3722
+496       3246
+599       3212
+403       2743
+414       2642
+411       2550
+250.02    2054
+707       1952
+585       1822
+584       1552
+250.01    1516
+285       1507
+491       1492
+780       1456
+682       1422
+425       1398
+486       1280
+518       1170
+424       1048
+413       1037
+250.6      891
+493        878
+305        701
+786        641
+280        599
+998        563
+
+--- diag_3 ---
+diag_3
+250       11466
+401        8240
+276        4953
+428        4412
+427        3785
+414        3635
+496        2504
+403        2277
+272        1966
+585        1930
+599        1870
+NaN        1419
+V45        1380
+250.02     1338
+707        1314
+780        1309
+285        1184
+425        1102
+250.6      1074
+424        1036
+305         919
+250.01      897
+682         872
+584         865
+518         752
+41          719
+493         688
+278         679
+530         622
+786         580
+
+[2] Numeric range audit
+
+time_in_hospital
+Variable          time_in_hospital
+Missing                          0
+Minimum                          1
+Maximum                         14
+Mean                      4.379364
+Median                         4.0
+Negative_Count                   0
+
+num_lab_procedures
+Variable          num_lab_procedures
+Missing                            0
+Minimum                            1
+Maximum                          132
+Mean                       42.907198
+Median                          44.0
+Negative_Count                     0
+
+num_procedures
+Variable          num_procedures
+Missing                        0
+Minimum                        0
+Maximum                        6
+Mean                    1.334196
+Median                       1.0
+Negative_Count                 0
+
+num_medications
+Variable          num_medications
+Missing                         0
+Minimum                         1
+Maximum                        81
+Mean                    15.979052
+Median                       15.0
+Negative_Count                  0
+
+number_outpatient
+Variable          number_outpatient
+Missing                           0
+Minimum                           0
+Maximum                          42
+Mean                       0.369257
+Median                          0.0
+Negative_Count                    0
+
+number_emergency
+Variable          number_emergency
+Missing                          0
+Minimum                          0
+Maximum                         76
+Mean                       0.19845
+Median                         0.0
+Negative_Count                   0
+
+number_inpatient
+Variable          number_inpatient
+Missing                          0
+Minimum                          0
+Maximum                         21
+Mean                      0.630954
+Median                         0.0
+Negative_Count                   0
+
+number_diagnoses
+Variable          number_diagnoses
+Missing                          0
+Minimum                          1
+Maximum                         16
+Mean                      7.401752
+Median                         8.0
+Negative_Count                   0
+
+encounter_id
+Variable              encounter_id
+Missing                          0
+Minimum                      12522
+Maximum                  443867222
+Mean              164967980.415744
+Median                 152230953.0
+Negative_Count                   0
+
+patient_nbr
+Variable              patient_nbr
+Missing                         0
+Minimum                       135
+Maximum                 189502619
+Mean              54260400.833501
+Median                 45415741.5
+Negative_Count                  0
+
+[3] Diagnosis value audit
+
+diag_1
+Missing: 20
+Empty strings: 0
+Unique values: 715
+
+diag_2
+Missing: 356
+Empty strings: 0
+Unique values: 747
+
+diag_3
+Missing: 1419
+Empty strings: 0
+Unique values: 786
+
+[4] Potential record-level quality flags
+
+Flag counts:
+missing_diag_1                   20
+missing_diag_2                  356
+missing_diag_3                 1419
+negative_time_in_hospital         0
+negative_num_lab_procedures       0
+negative_num_procedures           0
+negative_num_medications          0
+negative_number_outpatient        0
+negative_number_emergency         0
+negative_number_inpatient         0
+negative_number_diagnoses         0
+any_quality_flag               1518
+
+Records with at least one quality flag: 1518
+Records without quality flags: 97822
+
+[5] Missingness patterns
+ race  weight  medical_specialty  payer_code  diag_1  diag_2  diag_3  Record_Count
+False    True               True       False   False   False   False         30318
+False    True              False       False   False   False   False         25109
+False    True              False        True   False   False   False         22021
+False    True               True        True   False   False   False         15258
+False   False               True       False   False   False   False          1138
+False   False              False       False   False   False   False          1026
+ True    True               True       False   False   False   False           870
+ True    True              False       False   False   False   False           680
+False   False              False        True   False   False   False           501
+False    True              False        True   False   False    True           466
+False   False               True        True   False   False   False           301
+False    True              False       False   False   False    True           268
+ True    True              False        True   False   False   False           262
+ True    True               True        True   False   False   False           205
+False    True               True       False   False   False    True           192
+False    True               True        True   False   False    True           146
+False    True              False        True   False    True    True           127
+False    True              False       False   False    True    True            65
+ True   False               True       False   False   False   False            41
+ True   False              False       False   False   False   False            41
+
+[6] Final audit summary
+Audit records: 99,340
+Records with missing diagnosis: 1518
+Records with any quality flag: 1518
+
+Output files saved:
+05_category_distributions.csv
+05_diagnosis_audit.csv
+05_missingness_patterns.csv
+05_numeric_range_audit.csv
+05_quality_flag_summary.csv
+
+INVALID VALUE AUDIT COMPLETED
+===== INVALID VALUE AUDIT END =====

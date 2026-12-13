@@ -1,0 +1,17 @@
+========================================
+JOB START: Sat Dec 12 16:18:51 CST 2026
+========================================
+
+Loading Baseline results...
+
+Loading Class Weight results...
+
+Loading SMOTE results...
+Traceback (most recent call last):
+  File "/mmfs1/scratch/geumbi.lee/diabetes_xai/scripts/20_compare_imbalance_methods.py", line 240, in <module>
+    raise ValueError("Unexpected imbalance methods.")
+ValueError: Unexpected imbalance methods.
+========================================
+JOB END: Sat Dec 12 16:18:54 CST 2026
+Exit status: 1
+========================================

@@ -1,0 +1,128 @@
+========================================
+JOB START
+Fri Dec 11 00:10:11 CST 2026
+gpu0004
+========================================
+===========================================================================
+CLASS-WEIGHTED THRESHOLD OPTIMIZATION
+===========================================================================
+Records: 79,309
+Unique patients: 56,036
+Folds: 10
+Positive prevalence: 0.1134
+
+Processing: Logistic Regression
+  Fold 01: Threshold=0.5235, F1=0.2675, Recall=0.4454
+  Fold 02: Threshold=0.5235, F1=0.2555, Recall=0.4303
+  Fold 03: Threshold=0.5235, F1=0.2738, Recall=0.4585
+  Fold 04: Threshold=0.5235, F1=0.2649, Recall=0.4426
+  Fold 05: Threshold=0.5241, F1=0.2617, Recall=0.4551
+  Fold 06: Threshold=0.5241, F1=0.2567, Recall=0.4448
+  Fold 07: Threshold=0.5241, F1=0.2658, Recall=0.4449
+  Fold 08: Threshold=0.5235, F1=0.2661, Recall=0.4441
+  Fold 09: Threshold=0.5235, F1=0.2587, Recall=0.4395
+  Fold 10: Threshold=0.5235, F1=0.2478, Recall=0.4346
+
+Processing: Random Forest
+  Fold 01: Threshold=0.1326, F1=0.2641, Recall=0.4858
+  Fold 02: Threshold=0.1326, F1=0.2424, Recall=0.4610
+  Fold 03: Threshold=0.1333, F1=0.2592, Recall=0.4830
+  Fold 04: Threshold=0.1326, F1=0.2638, Recall=0.5011
+  Fold 05: Threshold=0.1326, F1=0.2500, Recall=0.5018
+  Fold 06: Threshold=0.1326, F1=0.2618, Recall=0.5276
+  Fold 07: Threshold=0.1326, F1=0.2495, Recall=0.4714
+  Fold 08: Threshold=0.1367, F1=0.2582, Recall=0.4742
+  Fold 09: Threshold=0.1326, F1=0.2554, Recall=0.4935
+  Fold 10: Threshold=0.1326, F1=0.2527, Recall=0.4994
+
+Processing: ANN
+  Fold 01: Threshold=0.5860, F1=0.2752, Recall=0.3908
+  Fold 02: Threshold=0.5860, F1=0.2542, Recall=0.3710
+  Fold 03: Threshold=0.5861, F1=0.2858, Recall=0.4330
+  Fold 04: Threshold=0.5594, F1=0.2733, Recall=0.4809
+  Fold 05: Threshold=0.5861, F1=0.2617, Recall=0.4166
+  Fold 06: Threshold=0.5579, F1=0.2653, Recall=0.4805
+  Fold 07: Threshold=0.5860, F1=0.2642, Recall=0.3954
+  Fold 08: Threshold=0.5860, F1=0.2769, Recall=0.4355
+  Fold 09: Threshold=0.5860, F1=0.2607, Recall=0.4190
+  Fold 10: Threshold=0.5496, F1=0.2565, Recall=0.5147
+
+Processing: XGBoost
+  Fold 01: Threshold=0.5369, F1=0.2886, Recall=0.4705
+  Fold 02: Threshold=0.5295, F1=0.2657, Recall=0.4863
+  Fold 03: Threshold=0.5334, F1=0.2813, Recall=0.4894
+  Fold 04: Threshold=0.5342, F1=0.2774, Recall=0.4640
+  Fold 05: Threshold=0.5334, F1=0.2845, Recall=0.5088
+  Fold 06: Threshold=0.5295, F1=0.2828, Recall=0.5207
+  Fold 07: Threshold=0.5295, F1=0.2801, Recall=0.5000
+  Fold 08: Threshold=0.5343, F1=0.2842, Recall=0.4828
+  Fold 09: Threshold=0.5327, F1=0.2811, Recall=0.4784
+  Fold 10: Threshold=0.5334, F1=0.2662, Recall=0.4688
+
+Processing: Hybrid CNN-LSTM
+  Fold 01: Threshold=0.5115, F1=0.2545, Recall=0.5229
+  Fold 02: Threshold=0.5115, F1=0.2421, Recall=0.5642
+  Fold 03: Threshold=0.4977, F1=0.2608, Recall=0.5979
+  Fold 04: Threshold=0.5270, F1=0.2521, Recall=0.5428
+  Fold 05: Threshold=0.5115, F1=0.2371, Recall=0.4551
+  Fold 06: Threshold=0.4977, F1=0.2386, Recall=0.5954
+  Fold 07: Threshold=0.5115, F1=0.2503, Recall=0.5474
+  Fold 08: Threshold=0.5115, F1=0.2603, Recall=0.5505
+  Fold 09: Threshold=0.5270, F1=0.2449, Recall=0.4525
+  Fold 10: Threshold=0.4977, F1=0.2366, Recall=0.5713
+
+Cross-fitted predictions saved.
+
+===========================================================================
+OVERALL METRICS
+===========================================================================
+              Model         Threshold_Type  Threshold  Accuracy  Precision  Recall     F1  ROC_AUC  PR_AUC  Brier_Score
+Logistic Regression                Default        0.5    0.6650     0.1730  0.5168 0.2592   0.6473  0.2007       0.2310
+Logistic Regression Cross-Fitted Optimized        NaN    0.7162     0.1858  0.4440 0.2619   0.6473  0.2007       0.2310
+      Random Forest                Default        0.5    0.8864     0.4124  0.0044 0.0088   0.6396  0.1904       0.0982
+      Random Forest Cross-Fitted Optimized        NaN    0.6768     0.1730  0.4895 0.2557   0.6396  0.1904       0.0982
+                ANN                Default        0.5    0.6144     0.1691  0.6131 0.2651   0.6551  0.2055       0.2250
+                ANN Cross-Fitted Optimized        NaN    0.7308     0.1933  0.4329 0.2673   0.6551  0.2055       0.2250
+            XGBoost                Default        0.5    0.6487     0.1787  0.5834 0.2736   0.6674  0.2219       0.2217
+            XGBoost Cross-Fitted Optimized        NaN    0.7148     0.1957  0.4868 0.2791   0.6674  0.2219       0.2217
+    Hybrid CNN-LSTM                Default        0.5    0.6136     0.1597  0.5646 0.2489   0.6209  0.1807       0.2291
+    Hybrid CNN-LSTM Cross-Fitted Optimized        NaN    0.6282     0.1608  0.5401 0.2478   0.6209  0.1807       0.2291
+
+===========================================================================
+FINAL THRESHOLDS FROM ALL DEVELOPMENT OOF DATA
+===========================================================================
+              Model  Selected_Threshold
+Logistic Regression              0.5235
+      Random Forest              0.1326
+                ANN              0.5860
+            XGBoost              0.5334
+    Hybrid CNN-LSTM              0.4977
+
+===========================================================================
+CROSS-FITTED FOLD METRIC SUMMARY
+===========================================================================
+                    Accuracy         Precision  ...  Recall      F1        
+                        mean     std      mean  ...     std    mean     std
+Model                                           ...                        
+ANN                   0.7307  0.0249    0.1945  ...  0.0456  0.2674  0.0101
+Hybrid CNN-LSTM       0.6282  0.0331    0.1612  ...  0.0509  0.2477  0.0092
+Logistic Regression   0.7162  0.0045    0.1857  ...  0.0084  0.2619  0.0074
+Random Forest         0.6768  0.0066    0.1731  ...  0.0191  0.2557  0.0071
+XGBoost               0.7149  0.0112    0.1958  ...  0.0183  0.2792  0.0076
+
+[5 rows x 8 columns]
+
+Saved files:
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/17_class_weighted_threshold_optimization.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/17_class_weighted_cross_fitted_predictions.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/17_class_weighted_threshold_overall_metrics.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/17_class_weighted_threshold_metrics_by_fold.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/17_class_weighted_selected_thresholds.json
+
+Independent test data was not used.
+CLASS-WEIGHTED THRESHOLD OPTIMIZATION COMPLETED.
+========================================
+JOB END
+Exit status: 0
+Fri Dec 11 00:10:48 CST 2026
+========================================

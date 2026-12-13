@@ -1,0 +1,28 @@
+===== JOB START =====
+Tue Dec  1 00:58:29 CST 2026
+gpu0001
+=================================================================
+PATIENT-LEVEL TRAIN/TEST SPLIT
+=================================================================
+Total encounters: 99,340
+Unique patients: 69,987
+
+Dataset split summary
+         Dataset  Encounters  Unique Patients  Positive Cases  Positive Rate (%)
+     Development       79309            56036            8995              11.34
+Independent Test       20031            13951            2319              11.58
+
+Split proportions
+Development: 0.7984
+Test: 0.2016
+
+Patient leakage check
+Overlapping patients: 0
+
+Saved files
+Development: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/development_data.csv
+Independent test: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/independent_test_data.csv
+
+Patient-level split completed successfully.
+===== JOB END =====
+Tue Dec  1 00:58:52 CST 2026

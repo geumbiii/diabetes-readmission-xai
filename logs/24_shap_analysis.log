@@ -1,0 +1,181 @@
+======================================================================
+EXPERIMENT 24: SHAP ANALYSIS
+======================================================================
+SHAP version: 0.46.0
+NumPy version: 1.26.4
+
+Independent test data
+--------------------------------------------------
+Shape: (20031, 18)
+Positive cases: 2319
+Negative cases: 17712
+Positive prevalence: 0.1158
+
+Loading fold models and preprocessors
+--------------------------------------------------
+Fold 1: 81 transformed features loaded
+  Booster feature names sanitized: 81
+Fold 2: 81 transformed features loaded
+  Booster feature names sanitized: 81
+Fold 3: 81 transformed features loaded
+  Booster feature names sanitized: 81
+Fold 4: 80 transformed features loaded
+  Booster feature names sanitized: 80
+Fold 5: 80 transformed features loaded
+  Booster feature names sanitized: 80
+Fold 6: 81 transformed features loaded
+  Booster feature names sanitized: 81
+Fold 7: 81 transformed features loaded
+  Booster feature names sanitized: 81
+Fold 8: 81 transformed features loaded
+  Booster feature names sanitized: 81
+Fold 9: 79 transformed features loaded
+  Booster feature names sanitized: 79
+Fold 10: 81 transformed features loaded
+  Booster feature names sanitized: 81
+
+Feature alignment audit
+--------------------------------------------------
+Union feature count: 81
+Fold 1: 81 features, 0 absent union features
+Fold 2: 81 features, 0 absent union features
+Fold 3: 81 features, 0 absent union features
+Fold 4: 80 features, 1 absent union features
+Fold 5: 80 features, 1 absent union features
+Fold 6: 81 features, 0 absent union features
+Fold 7: 81 features, 0 absent union features
+Fold 8: 81 features, 0 absent union features
+Fold 9: 79 features, 2 absent union features
+Fold 10: 81 features, 0 absent union features
+
+Calculating SHAP values
+--------------------------------------------------
+
+Processing Fold 1/10
+Fold 1: SHAP shape = (20031, 81)
+Fold 1: Mean predicted probability = 0.114796
+
+Processing Fold 2/10
+Fold 2: SHAP shape = (20031, 81)
+Fold 2: Mean predicted probability = 0.115227
+
+Processing Fold 3/10
+Fold 3: SHAP shape = (20031, 81)
+Fold 3: Mean predicted probability = 0.115292
+
+Processing Fold 4/10
+Fold 4: SHAP shape = (20031, 80)
+Fold 4: Mean predicted probability = 0.115635
+
+Processing Fold 5/10
+Fold 5: SHAP shape = (20031, 80)
+Fold 5: Mean predicted probability = 0.116196
+
+Processing Fold 6/10
+Fold 6: SHAP shape = (20031, 81)
+Fold 6: Mean predicted probability = 0.116054
+
+Processing Fold 7/10
+Fold 7: SHAP shape = (20031, 81)
+Fold 7: Mean predicted probability = 0.115485
+
+Processing Fold 8/10
+Fold 8: SHAP shape = (20031, 81)
+Fold 8: Mean predicted probability = 0.115516
+
+Processing Fold 9/10
+Fold 9: SHAP shape = (20031, 79)
+Fold 9: Mean predicted probability = 0.115173
+
+Processing Fold 10/10
+Fold 10: SHAP shape = (20031, 81)
+Fold 10: Mean predicted probability = 0.116072
+
+SHAP averaging completed.
+Mean SHAP matrix shape: (20031, 81)
+Ensemble probability shape: (20031,)
+
+Saving encoded SHAP values
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_mean_shap_values_encoded.csv
+
+Aggregating one-hot features
+--------------------------------------------------
+number_inpatient: 1 encoded columns
+number_outpatient: 1 encoded columns
+number_emergency: 1 encoded columns
+num_lab_procedures: 1 encoded columns
+num_procedures: 1 encoded columns
+num_medications: 1 encoded columns
+number_diagnoses: 1 encoded columns
+time_in_hospital: 1 encoded columns
+discharge_disposition_id: 21 encoded columns
+admission_type_id: 8 encoded columns
+admission_source_id: 16 encoded columns
+max_glu_serum: 4 encoded columns
+A1Cresult: 4 encoded columns
+age: 10 encoded columns
+gender: 2 encoded columns
+insulin: 4 encoded columns
+diabetesMed: 2 encoded columns
+change: 2 encoded columns
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_shap_global_importance_18_features.csv
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_shap_grouped_local_values.csv
+
+Generating global SHAP plot
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/figures/24_shap_global_importance.png
+
+Generating encoded SHAP summary plot
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/figures/24_shap_summary_encoded_top20.png
+
+Generating grouped SHAP summary plot
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/figures/24_shap_summary_original_18_features.png
+Saved: /mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_shap_config.json
+
+======================================================================
+TOP 18 ORIGINAL FEATURES
+======================================================================
+ Rank                  Feature  Mean_Abs_Grouped_SHAP  Mean_Grouped_SHAP  Positive_SHAP_Rate  Negative_SHAP_Rate
+    1         number_inpatient               0.318770          -0.047365            0.342319            0.657681
+    2 discharge_disposition_id               0.207074          -0.032969            0.383206            0.616794
+    3         number_diagnoses               0.056673           0.000112            0.630173            0.369827
+    4         time_in_hospital               0.049831          -0.000297            0.483550            0.516450
+    5              diabetesMed               0.037416          -0.002056            0.769308            0.230692
+    6         number_emergency               0.036292          -0.005402            0.121661            0.878339
+    7                      age               0.032406          -0.001060            0.653787            0.346213
+    8       num_lab_procedures               0.028859          -0.000873            0.631421            0.368579
+    9                  insulin               0.024455          -0.002158            0.252559            0.747441
+   10          num_medications               0.020294          -0.002468            0.507863            0.492137
+   11                A1Cresult               0.016664          -0.000665            0.833308            0.166692
+   12        admission_type_id               0.010657           0.000180            0.592581            0.407419
+   13           num_procedures               0.007669          -0.000973            0.440318            0.559682
+   14      admission_source_id               0.007637           0.000002            0.656183            0.343817
+   15                   gender               0.006661          -0.000216            0.458140            0.541860
+   16        number_outpatient               0.006574          -0.000012            0.231391            0.768609
+   17                   change               0.005277          -0.000135            0.533174            0.466826
+   18            max_glu_serum               0.002991          -0.000315            0.069842            0.930158
+
+Ensemble probability summary
+count    20031.000000
+mean         0.115545
+std          0.067087
+min          0.028599
+25%          0.070590
+50%          0.100282
+75%          0.138155
+max          0.749083
+dtype: float64
+
+Generated files
+--------------------------------------------------
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_mean_shap_values_encoded.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_shap_global_importance_18_features.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_shap_grouped_local_values.csv
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/24_shap_config.json
+
+Figures
+--------------------------------------------------
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/figures/24_shap_global_importance.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/figures/24_shap_summary_encoded_top20.png
+/mmfs1/scratch/geumbi.lee/diabetes_xai/results/24_shap/figures/24_shap_summary_original_18_features.png
+
+EXPERIMENT 24 COMPLETED.

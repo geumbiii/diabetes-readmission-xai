@@ -1,0 +1,114 @@
+===== COHORT REFINEMENT AUDIT START =====
+gpu0001
+======================================================================
+COHORT REFINEMENT AND MISSING VALUE AUDIT
+======================================================================
+
+Original records: 101,766
+Original unique patients: 71,518
+
+[Step 1] Death and hospice-related exclusions
+Removed: 2,423
+Remaining: 99,343
+
+[Step 2] Invalid or unknown gender exclusions
+Removed: 3
+Remaining: 99,340
+
+[Step 3] Duplicate encounter exclusions
+Removed: 0
+Remaining: 99,340
+
+[Step 4] Missing value audit
+
+Missing values by variable:
+                          Missing_Count  Missing_Rate_Percent
+weight                            96215                 96.85
+medical_specialty                 48614                 48.94
+payer_code                        39397                 39.66
+race                               2232                  2.25
+diag_3                             1419                  1.43
+diag_2                              356                  0.36
+diag_1                               20                  0.02
+encounter_id                          0                  0.00
+tolazamide                            0                  0.00
+glyburide                             0                  0.00
+tolbutamide                           0                  0.00
+pioglitazone                          0                  0.00
+rosiglitazone                         0                  0.00
+acarbose                              0                  0.00
+miglitol                              0                  0.00
+troglitazone                          0                  0.00
+citoglipton                           0                  0.00
+examide                               0                  0.00
+acetohexamide                         0                  0.00
+insulin                               0                  0.00
+glyburide-metformin                   0                  0.00
+glipizide-metformin                   0                  0.00
+glimepiride-pioglitazone              0                  0.00
+metformin-rosiglitazone               0                  0.00
+metformin-pioglitazone                0                  0.00
+change                                0                  0.00
+diabetesMed                           0                  0.00
+glipizide                             0                  0.00
+repaglinide                           0                  0.00
+glimepiride                           0                  0.00
+num_medications                       0                  0.00
+gender                                0                  0.00
+age                                   0                  0.00
+admission_type_id                     0                  0.00
+discharge_disposition_id              0                  0.00
+admission_source_id                   0                  0.00
+time_in_hospital                      0                  0.00
+num_lab_procedures                    0                  0.00
+num_procedures                        0                  0.00
+number_outpatient                     0                  0.00
+chlorpropamide                        0                  0.00
+number_emergency                      0                  0.00
+number_inpatient                      0                  0.00
+number_diagnoses                      0                  0.00
+max_glu_serum                         0                  0.00
+A1Cresult                             0                  0.00
+metformin                             0                  0.00
+patient_nbr                           0                  0.00
+nateglinide                           0                  0.00
+readmitted                            0                  0.00
+
+[Step 5] Missing values in the 18 Afridi predictors
+discharge_disposition_id    0
+admission_type_id           0
+diabetesMed                 0
+insulin                     0
+time_in_hospital            0
+gender                      0
+age                         0
+number_diagnoses            0
+num_medications             0
+num_procedures              0
+num_lab_procedures          0
+A1Cresult                   0
+max_glu_serum               0
+number_emergency            0
+number_outpatient           0
+number_inpatient            0
+admission_source_id         0
+change                      0
+
+Records with at least one missing Afridi predictor: 0
+
+[Step 6] Missing values across all original columns
+Records with at least one missing value: 98314
+Records with no missing values: 1026
+
+[Step 7] Cohort comparison
+After explicit exclusions: 99,340
+Afridi final cohort: 75,081
+Remaining difference: 24259
+
+Unique patients after explicit exclusions:
+69987
+
+Audit files saved in results/
+
+COHORT REFINEMENT AUDIT COMPLETED
+===== COHORT REFINEMENT AUDIT END =====
